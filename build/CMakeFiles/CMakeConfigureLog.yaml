@@ -4,6 +4,3096 @@ events:
   -
     kind: "message-v1"
     backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      The system is: Windows - 10.0.19045 - AMD64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeMinGWFindMake.cmake:5 (find_program)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_MAKE_PROGRAM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mingw32-make.exe"
+    candidate_directories:
+      - "C:/Users/Shihab S Samin/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Apps/flutter/bin/cache/dart-sdk/bin/"
+      - "C:/Python314/Scripts/"
+      - "C:/Python314/"
+      - "C:/Program Files/Eclipse Adoptium/jdk-21.0.7.6-hotspot/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/libnvvp/"
+      - "C:/Program Files/Python313/Scripts/"
+      - "C:/Program Files/Python313/"
+      - "C:/Python312/Scripts/"
+      - "C:/Python312/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/MinGW/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2024.3.2/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/GitHub CLI/"
+      - "C:/Program Files (x86)/cloudflared/"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/"
+      - "C:/Program Files/LLVM/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Apps/Microsoft VS Code/bin/"
+      - "C:/Apps/gradle-8.4/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Ollama/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WindowsApps/python.exe/"
+      - "C:/Users/Shihab S Samin/.lmstudio/bin/"
+      - "C:/Apps/flutter/bin/"
+      - "C:/Program Files/Java/jdk-21/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Warp/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/npm/"
+      - "C:/Program Files/Tesseract-OCR/"
+      - "C:/poppler-25.12.0/Library/bin/"
+      - "C:/Users/Shihab S Samin/.local/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Antigravity/bin/"
+      - "C:/Apps/emsdk/upstream/emscripten/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WinGet/Links/"
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/raylib/w64devkit/bin/"
+      - "/REGISTRY-NOTFOUND/bin/"
+      - "c:/MinGW/bin/"
+      - "/MinGW/bin/"
+      - "/REGISTRY-NOTFOUND/MinGW/bin/"
+    searched_directories:
+      - "C:/Users/Shihab S Samin/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/mingw32-make.exe.com"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/mingw32-make.exe"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/mingw32-make.exe.com"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/mingw32-make.exe"
+      - "C:/Apps/flutter/bin/cache/dart-sdk/bin/mingw32-make.exe.com"
+      - "C:/Apps/flutter/bin/cache/dart-sdk/bin/mingw32-make.exe"
+      - "C:/Python314/Scripts/mingw32-make.exe.com"
+      - "C:/Python314/Scripts/mingw32-make.exe"
+      - "C:/Python314/mingw32-make.exe.com"
+      - "C:/Python314/mingw32-make.exe"
+      - "C:/Program Files/Eclipse Adoptium/jdk-21.0.7.6-hotspot/bin/mingw32-make.exe.com"
+      - "C:/Program Files/Eclipse Adoptium/jdk-21.0.7.6-hotspot/bin/mingw32-make.exe"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/bin/mingw32-make.exe.com"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/bin/mingw32-make.exe"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/libnvvp/mingw32-make.exe.com"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/libnvvp/mingw32-make.exe"
+      - "C:/Program Files/Python313/Scripts/mingw32-make.exe.com"
+      - "C:/Program Files/Python313/Scripts/mingw32-make.exe"
+      - "C:/Program Files/Python313/mingw32-make.exe.com"
+      - "C:/Program Files/Python313/mingw32-make.exe"
+      - "C:/Python312/Scripts/mingw32-make.exe.com"
+      - "C:/Python312/Scripts/mingw32-make.exe"
+      - "C:/Python312/mingw32-make.exe.com"
+      - "C:/Python312/mingw32-make.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/mingw32-make.exe.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/mingw32-make.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/mingw32-make.exe.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/mingw32-make.exe"
+      - "C:/Windows/System32/mingw32-make.exe.com"
+      - "C:/Windows/System32/mingw32-make.exe"
+      - "C:/Windows/mingw32-make.exe.com"
+      - "C:/Windows/mingw32-make.exe"
+      - "C:/Windows/System32/wbem/mingw32-make.exe.com"
+      - "C:/Windows/System32/wbem/mingw32-make.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mingw32-make.exe.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mingw32-make.exe"
+      - "C:/Windows/System32/OpenSSH/mingw32-make.exe.com"
+      - "C:/Windows/System32/OpenSSH/mingw32-make.exe"
+      - "C:/ProgramData/chocolatey/bin/mingw32-make.exe.com"
+      - "C:/ProgramData/chocolatey/bin/mingw32-make.exe"
+      - "C:/Program Files/Git/cmd/mingw32-make.exe.com"
+      - "C:/Program Files/Git/cmd/mingw32-make.exe"
+      - "C:/MinGW/bin/mingw32-make.exe.com"
+      - "C:/MinGW/bin/mingw32-make.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/mingw32-make.exe.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/mingw32-make.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mingw32-make.exe.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mingw32-make.exe"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2024.3.2/mingw32-make.exe.com"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2024.3.2/mingw32-make.exe"
+      - "C:/Program Files/nodejs/mingw32-make.exe.com"
+      - "C:/Program Files/nodejs/mingw32-make.exe"
+      - "C:/Program Files/GitHub CLI/mingw32-make.exe.com"
+      - "C:/Program Files/GitHub CLI/mingw32-make.exe"
+      - "C:/Program Files (x86)/cloudflared/mingw32-make.exe.com"
+      - "C:/Program Files (x86)/cloudflared/mingw32-make.exe"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/mingw32-make.exe.com"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/mingw32-make.exe"
+      - "C:/Program Files/LLVM/bin/mingw32-make.exe.com"
+      - "C:/Program Files/LLVM/bin/mingw32-make.exe"
+      - "C:/Program Files/CMake/bin/mingw32-make.exe.com"
+      - "C:/Program Files/CMake/bin/mingw32-make.exe"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WindowsApps/mingw32-make.exe.com"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WindowsApps/mingw32-make.exe"
+      - "C:/Apps/Microsoft VS Code/bin/mingw32-make.exe.com"
+      - "C:/Apps/Microsoft VS Code/bin/mingw32-make.exe"
+      - "C:/Apps/gradle-8.4/bin/mingw32-make.exe.com"
+      - "C:/Apps/gradle-8.4/bin/mingw32-make.exe"
+      - "C:/Users/Shihab S Samin/AppData/Local/Android/Sdk/platform-tools/mingw32-make.exe.com"
+      - "C:/Users/Shihab S Samin/AppData/Local/Android/Sdk/platform-tools/mingw32-make.exe"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Ollama/mingw32-make.exe.com"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Ollama/mingw32-make.exe"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Python/Python310/mingw32-make.exe.com"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Python/Python310/mingw32-make.exe"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Python/Python310/Scripts/mingw32-make.exe.com"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Python/Python310/Scripts/mingw32-make.exe"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WindowsApps/python.exe/mingw32-make.exe.com"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WindowsApps/python.exe/mingw32-make.exe"
+      - "C:/Users/Shihab S Samin/.lmstudio/bin/mingw32-make.exe.com"
+      - "C:/Users/Shihab S Samin/.lmstudio/bin/mingw32-make.exe"
+      - "C:/Apps/flutter/bin/mingw32-make.exe.com"
+      - "C:/Apps/flutter/bin/mingw32-make.exe"
+      - "C:/Program Files/Java/jdk-21/bin/mingw32-make.exe.com"
+      - "C:/Program Files/Java/jdk-21/bin/mingw32-make.exe"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Warp/bin/mingw32-make.exe.com"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Warp/bin/mingw32-make.exe"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/npm/mingw32-make.exe.com"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/npm/mingw32-make.exe"
+      - "C:/Program Files/Tesseract-OCR/mingw32-make.exe.com"
+      - "C:/Program Files/Tesseract-OCR/mingw32-make.exe"
+      - "C:/poppler-25.12.0/Library/bin/mingw32-make.exe.com"
+      - "C:/poppler-25.12.0/Library/bin/mingw32-make.exe"
+      - "C:/Users/Shihab S Samin/.local/bin/mingw32-make.exe.com"
+      - "C:/Users/Shihab S Samin/.local/bin/mingw32-make.exe"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Antigravity/bin/mingw32-make.exe.com"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Antigravity/bin/mingw32-make.exe"
+      - "C:/Apps/emsdk/upstream/emscripten/mingw32-make.exe.com"
+      - "C:/Apps/emsdk/upstream/emscripten/mingw32-make.exe"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WinGet/Links/mingw32-make.exe.com"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WinGet/Links/mingw32-make.exe"
+      - "C:/msys64/ucrt64/bin/mingw32-make.exe.com"
+      - "C:/msys64/ucrt64/bin/mingw32-make.exe"
+      - "C:/raylib/w64devkit/bin/mingw32-make.exe.com"
+    found: "C:/raylib/w64devkit/bin/mingw32-make.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Apps\\flutter\\bin\\cache\\dart-sdk\\bin\\"
+        - "C:\\Python314\\Scripts\\"
+        - "C:\\Python314\\"
+        - "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.7.6-hotspot\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\libnvvp"
+        - "C:\\Program Files\\Python313\\Scripts\\"
+        - "C:\\Program Files\\Python313\\"
+        - "C:\\Python312\\Scripts\\"
+        - "C:\\Python312\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\MinGW\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2024.3.2\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files (x86)\\cloudflared\\"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files\\LLVM\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Apps\\Microsoft VS Code\\bin"
+        - "C:\\Apps\\gradle-8.4\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe"
+        - "C:\\Users\\Shihab S Samin\\.lmstudio\\bin"
+        - "C:\\Apps\\flutter\\bin"
+        - "C:\\Program Files\\Java\\jdk-21\\bin"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Warp\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\Tesseract-OCR\\"
+        - "C:\\poppler-25.12.0\\Library\\bin"
+        - "C:\\Users\\Shihab S Samin\\.local\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Apps\\emsdk\\upstream\\emscripten"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/msys64/ucrt64/share/cmake/Modules/"
+    found: "C:/msys64/ucrt64/share/cmake/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Apps\\flutter\\bin\\cache\\dart-sdk\\bin\\"
+        - "C:\\Python314\\Scripts\\"
+        - "C:\\Python314\\"
+        - "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.7.6-hotspot\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\libnvvp"
+        - "C:\\Program Files\\Python313\\Scripts\\"
+        - "C:\\Program Files\\Python313\\"
+        - "C:\\Python312\\Scripts\\"
+        - "C:\\Python312\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\MinGW\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2024.3.2\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files (x86)\\cloudflared\\"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files\\LLVM\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Apps\\Microsoft VS Code\\bin"
+        - "C:\\Apps\\gradle-8.4\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe"
+        - "C:\\Users\\Shihab S Samin\\.lmstudio\\bin"
+        - "C:\\Apps\\flutter\\bin"
+        - "C:\\Program Files\\Java\\jdk-21\\bin"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Warp\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\Tesseract-OCR\\"
+        - "C:\\poppler-25.12.0\\Library\\bin"
+        - "C:\\Users\\Shihab S Samin\\.local\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Apps\\emsdk\\upstream\\emscripten"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: C:/msys64/ucrt64/bin/g++.exe 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      1
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/msys64/ucrt64/share/cmake/Modules/"
+    found: "C:/msys64/ucrt64/share/cmake/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Apps\\flutter\\bin\\cache\\dart-sdk\\bin\\"
+        - "C:\\Python314\\Scripts\\"
+        - "C:\\Python314\\"
+        - "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.7.6-hotspot\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\libnvvp"
+        - "C:\\Program Files\\Python313\\Scripts\\"
+        - "C:\\Program Files\\Python313\\"
+        - "C:\\Python312\\Scripts\\"
+        - "C:\\Python312\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\MinGW\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2024.3.2\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files (x86)\\cloudflared\\"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files\\LLVM\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Apps\\Microsoft VS Code\\bin"
+        - "C:\\Apps\\gradle-8.4\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe"
+        - "C:\\Users\\Shihab S Samin\\.lmstudio\\bin"
+        - "C:\\Apps\\flutter\\bin"
+        - "C:\\Program Files\\Java\\jdk-21\\bin"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Warp\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\Tesseract-OCR\\"
+        - "C:\\poppler-25.12.0\\Library\\bin"
+        - "C:\\Users\\Shihab S Samin\\.local\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Apps\\emsdk\\upstream\\emscripten"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: C:/msys64/ucrt64/bin/g++.exe 
+      Build flags: 
+      Id flags: -c 
+      
+      The output was:
+      1
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/msys64/ucrt64/share/cmake/Modules/"
+    found: "C:/msys64/ucrt64/share/cmake/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Apps\\flutter\\bin\\cache\\dart-sdk\\bin\\"
+        - "C:\\Python314\\Scripts\\"
+        - "C:\\Python314\\"
+        - "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.7.6-hotspot\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\libnvvp"
+        - "C:\\Program Files\\Python313\\Scripts\\"
+        - "C:\\Program Files\\Python313\\"
+        - "C:\\Python312\\Scripts\\"
+        - "C:\\Python312\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\MinGW\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2024.3.2\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files (x86)\\cloudflared\\"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files\\LLVM\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Apps\\Microsoft VS Code\\bin"
+        - "C:\\Apps\\gradle-8.4\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe"
+        - "C:\\Users\\Shihab S Samin\\.lmstudio\\bin"
+        - "C:\\Apps\\flutter\\bin"
+        - "C:\\Program Files\\Java\\jdk-21\\bin"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Warp\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\Tesseract-OCR\\"
+        - "C:\\poppler-25.12.0\\Library\\bin"
+        - "C:\\Users\\Shihab S Samin\\.local\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Apps\\emsdk\\upstream\\emscripten"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: C:/msys64/ucrt64/bin/g++.exe 
+      Build flags: 
+      Id flags: --c++ 
+      
+      The output was:
+      1
+      g++.exe: error: unrecognized command-line option '--c++'
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/msys64/ucrt64/share/cmake/Modules/"
+    found: "C:/msys64/ucrt64/share/cmake/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Apps\\flutter\\bin\\cache\\dart-sdk\\bin\\"
+        - "C:\\Python314\\Scripts\\"
+        - "C:\\Python314\\"
+        - "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.7.6-hotspot\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\libnvvp"
+        - "C:\\Program Files\\Python313\\Scripts\\"
+        - "C:\\Program Files\\Python313\\"
+        - "C:\\Python312\\Scripts\\"
+        - "C:\\Python312\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\MinGW\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2024.3.2\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files (x86)\\cloudflared\\"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files\\LLVM\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Apps\\Microsoft VS Code\\bin"
+        - "C:\\Apps\\gradle-8.4\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe"
+        - "C:\\Users\\Shihab S Samin\\.lmstudio\\bin"
+        - "C:\\Apps\\flutter\\bin"
+        - "C:\\Program Files\\Java\\jdk-21\\bin"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Warp\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\Tesseract-OCR\\"
+        - "C:\\poppler-25.12.0\\Library\\bin"
+        - "C:\\Users\\Shihab S Samin\\.local\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Apps\\emsdk\\upstream\\emscripten"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: C:/msys64/ucrt64/bin/g++.exe 
+      Build flags: 
+      Id flags: --ec++ 
+      
+      The output was:
+      1
+      g++.exe: error: unrecognized command-line option '--ec++'; did you mean '-Weffc++'?
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/msys64/ucrt64/share/cmake/Modules/"
+    found: "C:/msys64/ucrt64/share/cmake/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Apps\\flutter\\bin\\cache\\dart-sdk\\bin\\"
+        - "C:\\Python314\\Scripts\\"
+        - "C:\\Python314\\"
+        - "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.7.6-hotspot\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\libnvvp"
+        - "C:\\Program Files\\Python313\\Scripts\\"
+        - "C:\\Program Files\\Python313\\"
+        - "C:\\Python312\\Scripts\\"
+        - "C:\\Python312\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\MinGW\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2024.3.2\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files (x86)\\cloudflared\\"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files\\LLVM\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Apps\\Microsoft VS Code\\bin"
+        - "C:\\Apps\\gradle-8.4\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe"
+        - "C:\\Users\\Shihab S Samin\\.lmstudio\\bin"
+        - "C:\\Apps\\flutter\\bin"
+        - "C:\\Program Files\\Java\\jdk-21\\bin"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Warp\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\Tesseract-OCR\\"
+        - "C:\\poppler-25.12.0\\Library\\bin"
+        - "C:\\Users\\Shihab S Samin\\.local\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Apps\\emsdk\\upstream\\emscripten"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: C:/msys64/ucrt64/bin/g++.exe 
+      Build flags: 
+      Id flags: --target=arm-arm-none-eabi;-mcpu=cortex-m3 
+      
+      The output was:
+      1
+      g++.exe: warning: '-mcpu=' is deprecated; use '-mtune=' or '-march=' instead
+      g++.exe: error: unrecognized command-line option '--target=arm-arm-none-eabi'
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/msys64/ucrt64/share/cmake/Modules/"
+    found: "C:/msys64/ucrt64/share/cmake/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Apps\\flutter\\bin\\cache\\dart-sdk\\bin\\"
+        - "C:\\Python314\\Scripts\\"
+        - "C:\\Python314\\"
+        - "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.7.6-hotspot\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\libnvvp"
+        - "C:\\Program Files\\Python313\\Scripts\\"
+        - "C:\\Program Files\\Python313\\"
+        - "C:\\Python312\\Scripts\\"
+        - "C:\\Python312\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\MinGW\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2024.3.2\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files (x86)\\cloudflared\\"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files\\LLVM\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Apps\\Microsoft VS Code\\bin"
+        - "C:\\Apps\\gradle-8.4\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe"
+        - "C:\\Users\\Shihab S Samin\\.lmstudio\\bin"
+        - "C:\\Apps\\flutter\\bin"
+        - "C:\\Program Files\\Java\\jdk-21\\bin"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Warp\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\Tesseract-OCR\\"
+        - "C:\\poppler-25.12.0\\Library\\bin"
+        - "C:\\Users\\Shihab S Samin\\.local\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Apps\\emsdk\\upstream\\emscripten"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: C:/msys64/ucrt64/bin/g++.exe 
+      Build flags: 
+      Id flags: -c;-I__does_not_exist__ 
+      
+      The output was:
+      1
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/msys64/ucrt64/share/cmake/Modules/"
+    found: "C:/msys64/ucrt64/share/cmake/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Apps\\flutter\\bin\\cache\\dart-sdk\\bin\\"
+        - "C:\\Python314\\Scripts\\"
+        - "C:\\Python314\\"
+        - "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.7.6-hotspot\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\libnvvp"
+        - "C:\\Program Files\\Python313\\Scripts\\"
+        - "C:\\Program Files\\Python313\\"
+        - "C:\\Python312\\Scripts\\"
+        - "C:\\Python312\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\MinGW\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2024.3.2\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files (x86)\\cloudflared\\"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files\\LLVM\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Apps\\Microsoft VS Code\\bin"
+        - "C:\\Apps\\gradle-8.4\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe"
+        - "C:\\Users\\Shihab S Samin\\.lmstudio\\bin"
+        - "C:\\Apps\\flutter\\bin"
+        - "C:\\Program Files\\Java\\jdk-21\\bin"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Warp\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\Tesseract-OCR\\"
+        - "C:\\poppler-25.12.0\\Library\\bin"
+        - "C:\\Users\\Shihab S Samin\\.local\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Apps\\emsdk\\upstream\\emscripten"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: C:/msys64/ucrt64/bin/g++.exe 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      1
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/msys64/ucrt64/share/cmake/Modules/"
+    found: "C:/msys64/ucrt64/share/cmake/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Apps\\flutter\\bin\\cache\\dart-sdk\\bin\\"
+        - "C:\\Python314\\Scripts\\"
+        - "C:\\Python314\\"
+        - "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.7.6-hotspot\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\libnvvp"
+        - "C:\\Program Files\\Python313\\Scripts\\"
+        - "C:\\Program Files\\Python313\\"
+        - "C:\\Python312\\Scripts\\"
+        - "C:\\Python312\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\MinGW\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2024.3.2\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files (x86)\\cloudflared\\"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files\\LLVM\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Apps\\Microsoft VS Code\\bin"
+        - "C:\\Apps\\gradle-8.4\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe"
+        - "C:\\Users\\Shihab S Samin\\.lmstudio\\bin"
+        - "C:\\Apps\\flutter\\bin"
+        - "C:\\Program Files\\Java\\jdk-21\\bin"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Warp\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\Tesseract-OCR\\"
+        - "C:\\poppler-25.12.0\\Library\\bin"
+        - "C:\\Users\\Shihab S Samin\\.local\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Apps\\emsdk\\upstream\\emscripten"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: C:/msys64/ucrt64/bin/g++.exe 
+      Build flags: 
+      Id flags: -c 
+      
+      The output was:
+      1
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/msys64/ucrt64/share/cmake/Modules/"
+    found: "C:/msys64/ucrt64/share/cmake/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Apps\\flutter\\bin\\cache\\dart-sdk\\bin\\"
+        - "C:\\Python314\\Scripts\\"
+        - "C:\\Python314\\"
+        - "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.7.6-hotspot\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\libnvvp"
+        - "C:\\Program Files\\Python313\\Scripts\\"
+        - "C:\\Program Files\\Python313\\"
+        - "C:\\Python312\\Scripts\\"
+        - "C:\\Python312\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\MinGW\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2024.3.2\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files (x86)\\cloudflared\\"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files\\LLVM\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Apps\\Microsoft VS Code\\bin"
+        - "C:\\Apps\\gradle-8.4\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe"
+        - "C:\\Users\\Shihab S Samin\\.lmstudio\\bin"
+        - "C:\\Apps\\flutter\\bin"
+        - "C:\\Program Files\\Java\\jdk-21\\bin"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Warp\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\Tesseract-OCR\\"
+        - "C:\\poppler-25.12.0\\Library\\bin"
+        - "C:\\Users\\Shihab S Samin\\.local\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Apps\\emsdk\\upstream\\emscripten"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: C:/msys64/ucrt64/bin/g++.exe 
+      Build flags: 
+      Id flags: --c++ 
+      
+      The output was:
+      1
+      g++.exe: error: unrecognized command-line option '--c++'
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/msys64/ucrt64/share/cmake/Modules/"
+    found: "C:/msys64/ucrt64/share/cmake/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Apps\\flutter\\bin\\cache\\dart-sdk\\bin\\"
+        - "C:\\Python314\\Scripts\\"
+        - "C:\\Python314\\"
+        - "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.7.6-hotspot\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\libnvvp"
+        - "C:\\Program Files\\Python313\\Scripts\\"
+        - "C:\\Program Files\\Python313\\"
+        - "C:\\Python312\\Scripts\\"
+        - "C:\\Python312\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\MinGW\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2024.3.2\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files (x86)\\cloudflared\\"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files\\LLVM\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Apps\\Microsoft VS Code\\bin"
+        - "C:\\Apps\\gradle-8.4\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe"
+        - "C:\\Users\\Shihab S Samin\\.lmstudio\\bin"
+        - "C:\\Apps\\flutter\\bin"
+        - "C:\\Program Files\\Java\\jdk-21\\bin"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Warp\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\Tesseract-OCR\\"
+        - "C:\\poppler-25.12.0\\Library\\bin"
+        - "C:\\Users\\Shihab S Samin\\.local\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Apps\\emsdk\\upstream\\emscripten"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: C:/msys64/ucrt64/bin/g++.exe 
+      Build flags: 
+      Id flags: --ec++ 
+      
+      The output was:
+      1
+      g++.exe: error: unrecognized command-line option '--ec++'; did you mean '-Weffc++'?
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/msys64/ucrt64/share/cmake/Modules/"
+    found: "C:/msys64/ucrt64/share/cmake/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Apps\\flutter\\bin\\cache\\dart-sdk\\bin\\"
+        - "C:\\Python314\\Scripts\\"
+        - "C:\\Python314\\"
+        - "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.7.6-hotspot\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\libnvvp"
+        - "C:\\Program Files\\Python313\\Scripts\\"
+        - "C:\\Program Files\\Python313\\"
+        - "C:\\Python312\\Scripts\\"
+        - "C:\\Python312\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\MinGW\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2024.3.2\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files (x86)\\cloudflared\\"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files\\LLVM\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Apps\\Microsoft VS Code\\bin"
+        - "C:\\Apps\\gradle-8.4\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe"
+        - "C:\\Users\\Shihab S Samin\\.lmstudio\\bin"
+        - "C:\\Apps\\flutter\\bin"
+        - "C:\\Program Files\\Java\\jdk-21\\bin"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Warp\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\Tesseract-OCR\\"
+        - "C:\\poppler-25.12.0\\Library\\bin"
+        - "C:\\Users\\Shihab S Samin\\.local\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Apps\\emsdk\\upstream\\emscripten"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: C:/msys64/ucrt64/bin/g++.exe 
+      Build flags: 
+      Id flags: --target=arm-arm-none-eabi;-mcpu=cortex-m3 
+      
+      The output was:
+      1
+      g++.exe: warning: '-mcpu=' is deprecated; use '-mtune=' or '-march=' instead
+      g++.exe: error: unrecognized command-line option '--target=arm-arm-none-eabi'
+      
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/msys64/ucrt64/share/cmake/Modules/"
+    found: "C:/msys64/ucrt64/share/cmake/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Apps\\flutter\\bin\\cache\\dart-sdk\\bin\\"
+        - "C:\\Python314\\Scripts\\"
+        - "C:\\Python314\\"
+        - "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.7.6-hotspot\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\libnvvp"
+        - "C:\\Program Files\\Python313\\Scripts\\"
+        - "C:\\Program Files\\Python313\\"
+        - "C:\\Python312\\Scripts\\"
+        - "C:\\Python312\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\MinGW\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2024.3.2\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files (x86)\\cloudflared\\"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files\\LLVM\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Apps\\Microsoft VS Code\\bin"
+        - "C:\\Apps\\gradle-8.4\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe"
+        - "C:\\Users\\Shihab S Samin\\.lmstudio\\bin"
+        - "C:\\Apps\\flutter\\bin"
+        - "C:\\Program Files\\Java\\jdk-21\\bin"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Warp\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\Tesseract-OCR\\"
+        - "C:\\poppler-25.12.0\\Library\\bin"
+        - "C:\\Users\\Shihab S Samin\\.local\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Apps\\emsdk\\upstream\\emscripten"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+      Compiler: C:/msys64/ucrt64/bin/g++.exe 
+      Build flags: 
+      Id flags: -c;-I__does_not_exist__ 
+      
+      The output was:
+      1
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:1309 (message)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:86 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Checking whether the CXX compiler is IAR using "" did not match "IAR .+ Compiler":
+      g++.exe: fatal error: no input files
+      compilation terminated.
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:1309 (message)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:86 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Checking whether the CXX compiler is IAR using "" did not match "IAR .+ Compiler":
+      g++.exe: fatal error: no input files
+      compilation terminated.
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ar"
+    candidate_directories:
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Apps/flutter/bin/cache/dart-sdk/bin/"
+      - "C:/Python314/Scripts/"
+      - "C:/Python314/"
+      - "C:/Program Files/Eclipse Adoptium/jdk-21.0.7.6-hotspot/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/libnvvp/"
+      - "C:/Program Files/Python313/Scripts/"
+      - "C:/Program Files/Python313/"
+      - "C:/Python312/Scripts/"
+      - "C:/Python312/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/MinGW/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2024.3.2/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/GitHub CLI/"
+      - "C:/Program Files (x86)/cloudflared/"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/"
+      - "C:/Program Files/LLVM/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Apps/Microsoft VS Code/bin/"
+      - "C:/Apps/gradle-8.4/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Ollama/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WindowsApps/python.exe/"
+      - "C:/Users/Shihab S Samin/.lmstudio/bin/"
+      - "C:/Apps/flutter/bin/"
+      - "C:/Program Files/Java/jdk-21/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Warp/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/npm/"
+      - "C:/Program Files/Tesseract-OCR/"
+      - "C:/poppler-25.12.0/Library/bin/"
+      - "C:/Users/Shihab S Samin/.local/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Antigravity/bin/"
+      - "C:/Apps/emsdk/upstream/emscripten/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WinGet/Links/"
+      - "C:/raylib/w64devkit/bin/"
+    searched_directories:
+      - "C:/msys64/ucrt64/bin/ar.com"
+    found: "C:/msys64/ucrt64/bin/ar.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Apps\\flutter\\bin\\cache\\dart-sdk\\bin\\"
+        - "C:\\Python314\\Scripts\\"
+        - "C:\\Python314\\"
+        - "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.7.6-hotspot\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\libnvvp"
+        - "C:\\Program Files\\Python313\\Scripts\\"
+        - "C:\\Program Files\\Python313\\"
+        - "C:\\Python312\\Scripts\\"
+        - "C:\\Python312\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\MinGW\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2024.3.2\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files (x86)\\cloudflared\\"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files\\LLVM\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Apps\\Microsoft VS Code\\bin"
+        - "C:\\Apps\\gradle-8.4\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe"
+        - "C:\\Users\\Shihab S Samin\\.lmstudio\\bin"
+        - "C:\\Apps\\flutter\\bin"
+        - "C:\\Program Files\\Java\\jdk-21\\bin"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Warp\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\Tesseract-OCR\\"
+        - "C:\\poppler-25.12.0\\Library\\bin"
+        - "C:\\Users\\Shihab S Samin\\.local\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Apps\\emsdk\\upstream\\emscripten"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_RANLIB"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ranlib"
+    candidate_directories:
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Apps/flutter/bin/cache/dart-sdk/bin/"
+      - "C:/Python314/Scripts/"
+      - "C:/Python314/"
+      - "C:/Program Files/Eclipse Adoptium/jdk-21.0.7.6-hotspot/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/libnvvp/"
+      - "C:/Program Files/Python313/Scripts/"
+      - "C:/Program Files/Python313/"
+      - "C:/Python312/Scripts/"
+      - "C:/Python312/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/MinGW/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2024.3.2/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/GitHub CLI/"
+      - "C:/Program Files (x86)/cloudflared/"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/"
+      - "C:/Program Files/LLVM/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Apps/Microsoft VS Code/bin/"
+      - "C:/Apps/gradle-8.4/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Ollama/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WindowsApps/python.exe/"
+      - "C:/Users/Shihab S Samin/.lmstudio/bin/"
+      - "C:/Apps/flutter/bin/"
+      - "C:/Program Files/Java/jdk-21/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Warp/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/npm/"
+      - "C:/Program Files/Tesseract-OCR/"
+      - "C:/poppler-25.12.0/Library/bin/"
+      - "C:/Users/Shihab S Samin/.local/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Antigravity/bin/"
+      - "C:/Apps/emsdk/upstream/emscripten/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WinGet/Links/"
+      - "C:/raylib/w64devkit/bin/"
+    searched_directories:
+      - "C:/msys64/ucrt64/bin/ranlib.com"
+    found: "C:/msys64/ucrt64/bin/ranlib.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Apps\\flutter\\bin\\cache\\dart-sdk\\bin\\"
+        - "C:\\Python314\\Scripts\\"
+        - "C:\\Python314\\"
+        - "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.7.6-hotspot\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\libnvvp"
+        - "C:\\Program Files\\Python313\\Scripts\\"
+        - "C:\\Program Files\\Python313\\"
+        - "C:\\Python312\\Scripts\\"
+        - "C:\\Python312\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\MinGW\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2024.3.2\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files (x86)\\cloudflared\\"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files\\LLVM\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Apps\\Microsoft VS Code\\bin"
+        - "C:\\Apps\\gradle-8.4\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe"
+        - "C:\\Users\\Shihab S Samin\\.lmstudio\\bin"
+        - "C:\\Apps\\flutter\\bin"
+        - "C:\\Program Files\\Java\\jdk-21\\bin"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Warp\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\Tesseract-OCR\\"
+        - "C:\\poppler-25.12.0\\Library\\bin"
+        - "C:\\Users\\Shihab S Samin\\.local\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Apps\\emsdk\\upstream\\emscripten"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_STRIP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "strip"
+    candidate_directories:
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Apps/flutter/bin/cache/dart-sdk/bin/"
+      - "C:/Python314/Scripts/"
+      - "C:/Python314/"
+      - "C:/Program Files/Eclipse Adoptium/jdk-21.0.7.6-hotspot/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/libnvvp/"
+      - "C:/Program Files/Python313/Scripts/"
+      - "C:/Program Files/Python313/"
+      - "C:/Python312/Scripts/"
+      - "C:/Python312/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/MinGW/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2024.3.2/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/GitHub CLI/"
+      - "C:/Program Files (x86)/cloudflared/"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/"
+      - "C:/Program Files/LLVM/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Apps/Microsoft VS Code/bin/"
+      - "C:/Apps/gradle-8.4/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Ollama/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WindowsApps/python.exe/"
+      - "C:/Users/Shihab S Samin/.lmstudio/bin/"
+      - "C:/Apps/flutter/bin/"
+      - "C:/Program Files/Java/jdk-21/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Warp/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/npm/"
+      - "C:/Program Files/Tesseract-OCR/"
+      - "C:/poppler-25.12.0/Library/bin/"
+      - "C:/Users/Shihab S Samin/.local/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Antigravity/bin/"
+      - "C:/Apps/emsdk/upstream/emscripten/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WinGet/Links/"
+      - "C:/raylib/w64devkit/bin/"
+    searched_directories:
+      - "C:/msys64/ucrt64/bin/strip.com"
+    found: "C:/msys64/ucrt64/bin/strip.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Apps\\flutter\\bin\\cache\\dart-sdk\\bin\\"
+        - "C:\\Python314\\Scripts\\"
+        - "C:\\Python314\\"
+        - "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.7.6-hotspot\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\libnvvp"
+        - "C:\\Program Files\\Python313\\Scripts\\"
+        - "C:\\Program Files\\Python313\\"
+        - "C:\\Python312\\Scripts\\"
+        - "C:\\Python312\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\MinGW\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2024.3.2\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files (x86)\\cloudflared\\"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files\\LLVM\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Apps\\Microsoft VS Code\\bin"
+        - "C:\\Apps\\gradle-8.4\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe"
+        - "C:\\Users\\Shihab S Samin\\.lmstudio\\bin"
+        - "C:\\Apps\\flutter\\bin"
+        - "C:\\Program Files\\Java\\jdk-21\\bin"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Warp\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\Tesseract-OCR\\"
+        - "C:\\poppler-25.12.0\\Library\\bin"
+        - "C:\\Users\\Shihab S Samin\\.local\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Apps\\emsdk\\upstream\\emscripten"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ld"
+    candidate_directories:
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Apps/flutter/bin/cache/dart-sdk/bin/"
+      - "C:/Python314/Scripts/"
+      - "C:/Python314/"
+      - "C:/Program Files/Eclipse Adoptium/jdk-21.0.7.6-hotspot/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/libnvvp/"
+      - "C:/Program Files/Python313/Scripts/"
+      - "C:/Program Files/Python313/"
+      - "C:/Python312/Scripts/"
+      - "C:/Python312/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/MinGW/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2024.3.2/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/GitHub CLI/"
+      - "C:/Program Files (x86)/cloudflared/"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/"
+      - "C:/Program Files/LLVM/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Apps/Microsoft VS Code/bin/"
+      - "C:/Apps/gradle-8.4/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Ollama/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WindowsApps/python.exe/"
+      - "C:/Users/Shihab S Samin/.lmstudio/bin/"
+      - "C:/Apps/flutter/bin/"
+      - "C:/Program Files/Java/jdk-21/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Warp/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/npm/"
+      - "C:/Program Files/Tesseract-OCR/"
+      - "C:/poppler-25.12.0/Library/bin/"
+      - "C:/Users/Shihab S Samin/.local/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Antigravity/bin/"
+      - "C:/Apps/emsdk/upstream/emscripten/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WinGet/Links/"
+      - "C:/raylib/w64devkit/bin/"
+    searched_directories:
+      - "C:/msys64/ucrt64/bin/ld.com"
+    found: "C:/msys64/ucrt64/bin/ld.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Apps\\flutter\\bin\\cache\\dart-sdk\\bin\\"
+        - "C:\\Python314\\Scripts\\"
+        - "C:\\Python314\\"
+        - "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.7.6-hotspot\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\libnvvp"
+        - "C:\\Program Files\\Python313\\Scripts\\"
+        - "C:\\Program Files\\Python313\\"
+        - "C:\\Python312\\Scripts\\"
+        - "C:\\Python312\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\MinGW\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2024.3.2\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files (x86)\\cloudflared\\"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files\\LLVM\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Apps\\Microsoft VS Code\\bin"
+        - "C:\\Apps\\gradle-8.4\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe"
+        - "C:\\Users\\Shihab S Samin\\.lmstudio\\bin"
+        - "C:\\Apps\\flutter\\bin"
+        - "C:\\Program Files\\Java\\jdk-21\\bin"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Warp\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\Tesseract-OCR\\"
+        - "C:\\poppler-25.12.0\\Library\\bin"
+        - "C:\\Users\\Shihab S Samin\\.local\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Apps\\emsdk\\upstream\\emscripten"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_NM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "nm"
+    candidate_directories:
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Apps/flutter/bin/cache/dart-sdk/bin/"
+      - "C:/Python314/Scripts/"
+      - "C:/Python314/"
+      - "C:/Program Files/Eclipse Adoptium/jdk-21.0.7.6-hotspot/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/libnvvp/"
+      - "C:/Program Files/Python313/Scripts/"
+      - "C:/Program Files/Python313/"
+      - "C:/Python312/Scripts/"
+      - "C:/Python312/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/MinGW/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2024.3.2/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/GitHub CLI/"
+      - "C:/Program Files (x86)/cloudflared/"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/"
+      - "C:/Program Files/LLVM/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Apps/Microsoft VS Code/bin/"
+      - "C:/Apps/gradle-8.4/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Ollama/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WindowsApps/python.exe/"
+      - "C:/Users/Shihab S Samin/.lmstudio/bin/"
+      - "C:/Apps/flutter/bin/"
+      - "C:/Program Files/Java/jdk-21/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Warp/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/npm/"
+      - "C:/Program Files/Tesseract-OCR/"
+      - "C:/poppler-25.12.0/Library/bin/"
+      - "C:/Users/Shihab S Samin/.local/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Antigravity/bin/"
+      - "C:/Apps/emsdk/upstream/emscripten/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WinGet/Links/"
+      - "C:/raylib/w64devkit/bin/"
+    searched_directories:
+      - "C:/msys64/ucrt64/bin/nm.com"
+    found: "C:/msys64/ucrt64/bin/nm.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Apps\\flutter\\bin\\cache\\dart-sdk\\bin\\"
+        - "C:\\Python314\\Scripts\\"
+        - "C:\\Python314\\"
+        - "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.7.6-hotspot\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\libnvvp"
+        - "C:\\Program Files\\Python313\\Scripts\\"
+        - "C:\\Program Files\\Python313\\"
+        - "C:\\Python312\\Scripts\\"
+        - "C:\\Python312\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\MinGW\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2024.3.2\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files (x86)\\cloudflared\\"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files\\LLVM\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Apps\\Microsoft VS Code\\bin"
+        - "C:\\Apps\\gradle-8.4\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe"
+        - "C:\\Users\\Shihab S Samin\\.lmstudio\\bin"
+        - "C:\\Apps\\flutter\\bin"
+        - "C:\\Program Files\\Java\\jdk-21\\bin"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Warp\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\Tesseract-OCR\\"
+        - "C:\\poppler-25.12.0\\Library\\bin"
+        - "C:\\Users\\Shihab S Samin\\.local\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Apps\\emsdk\\upstream\\emscripten"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJDUMP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objdump"
+    candidate_directories:
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Apps/flutter/bin/cache/dart-sdk/bin/"
+      - "C:/Python314/Scripts/"
+      - "C:/Python314/"
+      - "C:/Program Files/Eclipse Adoptium/jdk-21.0.7.6-hotspot/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/libnvvp/"
+      - "C:/Program Files/Python313/Scripts/"
+      - "C:/Program Files/Python313/"
+      - "C:/Python312/Scripts/"
+      - "C:/Python312/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/MinGW/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2024.3.2/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/GitHub CLI/"
+      - "C:/Program Files (x86)/cloudflared/"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/"
+      - "C:/Program Files/LLVM/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Apps/Microsoft VS Code/bin/"
+      - "C:/Apps/gradle-8.4/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Ollama/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WindowsApps/python.exe/"
+      - "C:/Users/Shihab S Samin/.lmstudio/bin/"
+      - "C:/Apps/flutter/bin/"
+      - "C:/Program Files/Java/jdk-21/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Warp/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/npm/"
+      - "C:/Program Files/Tesseract-OCR/"
+      - "C:/poppler-25.12.0/Library/bin/"
+      - "C:/Users/Shihab S Samin/.local/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Antigravity/bin/"
+      - "C:/Apps/emsdk/upstream/emscripten/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WinGet/Links/"
+      - "C:/raylib/w64devkit/bin/"
+    searched_directories:
+      - "C:/msys64/ucrt64/bin/objdump.com"
+    found: "C:/msys64/ucrt64/bin/objdump.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Apps\\flutter\\bin\\cache\\dart-sdk\\bin\\"
+        - "C:\\Python314\\Scripts\\"
+        - "C:\\Python314\\"
+        - "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.7.6-hotspot\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\libnvvp"
+        - "C:\\Program Files\\Python313\\Scripts\\"
+        - "C:\\Program Files\\Python313\\"
+        - "C:\\Python312\\Scripts\\"
+        - "C:\\Python312\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\MinGW\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2024.3.2\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files (x86)\\cloudflared\\"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files\\LLVM\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Apps\\Microsoft VS Code\\bin"
+        - "C:\\Apps\\gradle-8.4\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe"
+        - "C:\\Users\\Shihab S Samin\\.lmstudio\\bin"
+        - "C:\\Apps\\flutter\\bin"
+        - "C:\\Program Files\\Java\\jdk-21\\bin"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Warp\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\Tesseract-OCR\\"
+        - "C:\\poppler-25.12.0\\Library\\bin"
+        - "C:\\Users\\Shihab S Samin\\.local\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Apps\\emsdk\\upstream\\emscripten"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJCOPY"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objcopy"
+    candidate_directories:
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Apps/flutter/bin/cache/dart-sdk/bin/"
+      - "C:/Python314/Scripts/"
+      - "C:/Python314/"
+      - "C:/Program Files/Eclipse Adoptium/jdk-21.0.7.6-hotspot/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/libnvvp/"
+      - "C:/Program Files/Python313/Scripts/"
+      - "C:/Program Files/Python313/"
+      - "C:/Python312/Scripts/"
+      - "C:/Python312/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/MinGW/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2024.3.2/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/GitHub CLI/"
+      - "C:/Program Files (x86)/cloudflared/"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/"
+      - "C:/Program Files/LLVM/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Apps/Microsoft VS Code/bin/"
+      - "C:/Apps/gradle-8.4/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Ollama/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WindowsApps/python.exe/"
+      - "C:/Users/Shihab S Samin/.lmstudio/bin/"
+      - "C:/Apps/flutter/bin/"
+      - "C:/Program Files/Java/jdk-21/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Warp/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/npm/"
+      - "C:/Program Files/Tesseract-OCR/"
+      - "C:/poppler-25.12.0/Library/bin/"
+      - "C:/Users/Shihab S Samin/.local/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Antigravity/bin/"
+      - "C:/Apps/emsdk/upstream/emscripten/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WinGet/Links/"
+      - "C:/raylib/w64devkit/bin/"
+    searched_directories:
+      - "C:/msys64/ucrt64/bin/objcopy.com"
+    found: "C:/msys64/ucrt64/bin/objcopy.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Apps\\flutter\\bin\\cache\\dart-sdk\\bin\\"
+        - "C:\\Python314\\Scripts\\"
+        - "C:\\Python314\\"
+        - "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.7.6-hotspot\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\libnvvp"
+        - "C:\\Program Files\\Python313\\Scripts\\"
+        - "C:\\Program Files\\Python313\\"
+        - "C:\\Python312\\Scripts\\"
+        - "C:\\Python312\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\MinGW\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2024.3.2\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files (x86)\\cloudflared\\"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files\\LLVM\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Apps\\Microsoft VS Code\\bin"
+        - "C:\\Apps\\gradle-8.4\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe"
+        - "C:\\Users\\Shihab S Samin\\.lmstudio\\bin"
+        - "C:\\Apps\\flutter\\bin"
+        - "C:\\Program Files\\Java\\jdk-21\\bin"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Warp\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\Tesseract-OCR\\"
+        - "C:\\poppler-25.12.0\\Library\\bin"
+        - "C:\\Users\\Shihab S Samin\\.local\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Apps\\emsdk\\upstream\\emscripten"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_READELF"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "readelf"
+    candidate_directories:
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Apps/flutter/bin/cache/dart-sdk/bin/"
+      - "C:/Python314/Scripts/"
+      - "C:/Python314/"
+      - "C:/Program Files/Eclipse Adoptium/jdk-21.0.7.6-hotspot/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/libnvvp/"
+      - "C:/Program Files/Python313/Scripts/"
+      - "C:/Program Files/Python313/"
+      - "C:/Python312/Scripts/"
+      - "C:/Python312/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/MinGW/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2024.3.2/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/GitHub CLI/"
+      - "C:/Program Files (x86)/cloudflared/"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/"
+      - "C:/Program Files/LLVM/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Apps/Microsoft VS Code/bin/"
+      - "C:/Apps/gradle-8.4/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Ollama/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WindowsApps/python.exe/"
+      - "C:/Users/Shihab S Samin/.lmstudio/bin/"
+      - "C:/Apps/flutter/bin/"
+      - "C:/Program Files/Java/jdk-21/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Warp/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/npm/"
+      - "C:/Program Files/Tesseract-OCR/"
+      - "C:/poppler-25.12.0/Library/bin/"
+      - "C:/Users/Shihab S Samin/.local/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Antigravity/bin/"
+      - "C:/Apps/emsdk/upstream/emscripten/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WinGet/Links/"
+      - "C:/raylib/w64devkit/bin/"
+    searched_directories:
+      - "C:/msys64/ucrt64/bin/readelf.com"
+    found: "C:/msys64/ucrt64/bin/readelf.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Apps\\flutter\\bin\\cache\\dart-sdk\\bin\\"
+        - "C:\\Python314\\Scripts\\"
+        - "C:\\Python314\\"
+        - "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.7.6-hotspot\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\libnvvp"
+        - "C:\\Program Files\\Python313\\Scripts\\"
+        - "C:\\Program Files\\Python313\\"
+        - "C:\\Python312\\Scripts\\"
+        - "C:\\Python312\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\MinGW\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2024.3.2\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files (x86)\\cloudflared\\"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files\\LLVM\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Apps\\Microsoft VS Code\\bin"
+        - "C:\\Apps\\gradle-8.4\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe"
+        - "C:\\Users\\Shihab S Samin\\.lmstudio\\bin"
+        - "C:\\Apps\\flutter\\bin"
+        - "C:\\Program Files\\Java\\jdk-21\\bin"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Warp\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\Tesseract-OCR\\"
+        - "C:\\poppler-25.12.0\\Library\\bin"
+        - "C:\\Users\\Shihab S Samin\\.local\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Apps\\emsdk\\upstream\\emscripten"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_DLLTOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "dlltool"
+    candidate_directories:
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Apps/flutter/bin/cache/dart-sdk/bin/"
+      - "C:/Python314/Scripts/"
+      - "C:/Python314/"
+      - "C:/Program Files/Eclipse Adoptium/jdk-21.0.7.6-hotspot/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/libnvvp/"
+      - "C:/Program Files/Python313/Scripts/"
+      - "C:/Program Files/Python313/"
+      - "C:/Python312/Scripts/"
+      - "C:/Python312/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/MinGW/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2024.3.2/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/GitHub CLI/"
+      - "C:/Program Files (x86)/cloudflared/"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/"
+      - "C:/Program Files/LLVM/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Apps/Microsoft VS Code/bin/"
+      - "C:/Apps/gradle-8.4/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Ollama/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WindowsApps/python.exe/"
+      - "C:/Users/Shihab S Samin/.lmstudio/bin/"
+      - "C:/Apps/flutter/bin/"
+      - "C:/Program Files/Java/jdk-21/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Warp/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/npm/"
+      - "C:/Program Files/Tesseract-OCR/"
+      - "C:/poppler-25.12.0/Library/bin/"
+      - "C:/Users/Shihab S Samin/.local/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Antigravity/bin/"
+      - "C:/Apps/emsdk/upstream/emscripten/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WinGet/Links/"
+      - "C:/raylib/w64devkit/bin/"
+    searched_directories:
+      - "C:/msys64/ucrt64/bin/dlltool.com"
+    found: "C:/msys64/ucrt64/bin/dlltool.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Apps\\flutter\\bin\\cache\\dart-sdk\\bin\\"
+        - "C:\\Python314\\Scripts\\"
+        - "C:\\Python314\\"
+        - "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.7.6-hotspot\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\libnvvp"
+        - "C:\\Program Files\\Python313\\Scripts\\"
+        - "C:\\Program Files\\Python313\\"
+        - "C:\\Python312\\Scripts\\"
+        - "C:\\Python312\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\MinGW\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2024.3.2\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files (x86)\\cloudflared\\"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files\\LLVM\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Apps\\Microsoft VS Code\\bin"
+        - "C:\\Apps\\gradle-8.4\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe"
+        - "C:\\Users\\Shihab S Samin\\.lmstudio\\bin"
+        - "C:\\Apps\\flutter\\bin"
+        - "C:\\Program Files\\Java\\jdk-21\\bin"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Warp\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\Tesseract-OCR\\"
+        - "C:\\poppler-25.12.0\\Library\\bin"
+        - "C:\\Users\\Shihab S Samin\\.local\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Apps\\emsdk\\upstream\\emscripten"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_ADDR2LINE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "addr2line"
+    candidate_directories:
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Apps/flutter/bin/cache/dart-sdk/bin/"
+      - "C:/Python314/Scripts/"
+      - "C:/Python314/"
+      - "C:/Program Files/Eclipse Adoptium/jdk-21.0.7.6-hotspot/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/libnvvp/"
+      - "C:/Program Files/Python313/Scripts/"
+      - "C:/Program Files/Python313/"
+      - "C:/Python312/Scripts/"
+      - "C:/Python312/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/MinGW/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2024.3.2/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/GitHub CLI/"
+      - "C:/Program Files (x86)/cloudflared/"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/"
+      - "C:/Program Files/LLVM/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Apps/Microsoft VS Code/bin/"
+      - "C:/Apps/gradle-8.4/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Ollama/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WindowsApps/python.exe/"
+      - "C:/Users/Shihab S Samin/.lmstudio/bin/"
+      - "C:/Apps/flutter/bin/"
+      - "C:/Program Files/Java/jdk-21/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Warp/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/npm/"
+      - "C:/Program Files/Tesseract-OCR/"
+      - "C:/poppler-25.12.0/Library/bin/"
+      - "C:/Users/Shihab S Samin/.local/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Antigravity/bin/"
+      - "C:/Apps/emsdk/upstream/emscripten/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WinGet/Links/"
+      - "C:/raylib/w64devkit/bin/"
+    searched_directories:
+      - "C:/msys64/ucrt64/bin/addr2line.com"
+    found: "C:/msys64/ucrt64/bin/addr2line.exe"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Apps\\flutter\\bin\\cache\\dart-sdk\\bin\\"
+        - "C:\\Python314\\Scripts\\"
+        - "C:\\Python314\\"
+        - "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.7.6-hotspot\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\libnvvp"
+        - "C:\\Program Files\\Python313\\Scripts\\"
+        - "C:\\Program Files\\Python313\\"
+        - "C:\\Python312\\Scripts\\"
+        - "C:\\Python312\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\MinGW\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2024.3.2\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files (x86)\\cloudflared\\"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files\\LLVM\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Apps\\Microsoft VS Code\\bin"
+        - "C:\\Apps\\gradle-8.4\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe"
+        - "C:\\Users\\Shihab S Samin\\.lmstudio\\bin"
+        - "C:\\Apps\\flutter\\bin"
+        - "C:\\Program Files\\Java\\jdk-21\\bin"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Warp\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\Tesseract-OCR\\"
+        - "C:\\poppler-25.12.0\\Library\\bin"
+        - "C:\\Users\\Shihab S Samin\\.local\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Apps\\emsdk\\upstream\\emscripten"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:3 (project)"
+    mode: "program"
+    variable: "CMAKE_TAPI"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "tapi"
+    candidate_directories:
+      - "C:/msys64/ucrt64/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
+      - "C:/Apps/flutter/bin/cache/dart-sdk/bin/"
+      - "C:/Python314/Scripts/"
+      - "C:/Python314/"
+      - "C:/Program Files/Eclipse Adoptium/jdk-21.0.7.6-hotspot/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/bin/"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/libnvvp/"
+      - "C:/Program Files/Python313/Scripts/"
+      - "C:/Program Files/Python313/"
+      - "C:/Python312/Scripts/"
+      - "C:/Python312/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/MinGW/bin/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2024.3.2/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/GitHub CLI/"
+      - "C:/Program Files (x86)/cloudflared/"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/"
+      - "C:/Program Files/LLVM/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Apps/Microsoft VS Code/bin/"
+      - "C:/Apps/gradle-8.4/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Android/Sdk/platform-tools/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Ollama/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Python/Python310/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Python/Python310/Scripts/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WindowsApps/python.exe/"
+      - "C:/Users/Shihab S Samin/.lmstudio/bin/"
+      - "C:/Apps/flutter/bin/"
+      - "C:/Program Files/Java/jdk-21/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Warp/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/npm/"
+      - "C:/Program Files/Tesseract-OCR/"
+      - "C:/poppler-25.12.0/Library/bin/"
+      - "C:/Users/Shihab S Samin/.local/bin/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Antigravity/bin/"
+      - "C:/Apps/emsdk/upstream/emscripten/"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WinGet/Links/"
+      - "C:/raylib/w64devkit/bin/"
+    searched_directories:
+      - "C:/msys64/ucrt64/bin/tapi.com"
+      - "C:/msys64/ucrt64/bin/tapi.exe"
+      - "C:/msys64/ucrt64/bin/tapi"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/tapi.com"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/tapi.exe"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/tapi"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/tapi.com"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/tapi.exe"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/tapi"
+      - "C:/Apps/flutter/bin/cache/dart-sdk/bin/tapi.com"
+      - "C:/Apps/flutter/bin/cache/dart-sdk/bin/tapi.exe"
+      - "C:/Apps/flutter/bin/cache/dart-sdk/bin/tapi"
+      - "C:/Python314/Scripts/tapi.com"
+      - "C:/Python314/Scripts/tapi.exe"
+      - "C:/Python314/Scripts/tapi"
+      - "C:/Python314/tapi.com"
+      - "C:/Python314/tapi.exe"
+      - "C:/Python314/tapi"
+      - "C:/Program Files/Eclipse Adoptium/jdk-21.0.7.6-hotspot/bin/tapi.com"
+      - "C:/Program Files/Eclipse Adoptium/jdk-21.0.7.6-hotspot/bin/tapi.exe"
+      - "C:/Program Files/Eclipse Adoptium/jdk-21.0.7.6-hotspot/bin/tapi"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/bin/tapi.com"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/bin/tapi.exe"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/bin/tapi"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/libnvvp/tapi.com"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/libnvvp/tapi.exe"
+      - "C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/libnvvp/tapi"
+      - "C:/Program Files/Python313/Scripts/tapi.com"
+      - "C:/Program Files/Python313/Scripts/tapi.exe"
+      - "C:/Program Files/Python313/Scripts/tapi"
+      - "C:/Program Files/Python313/tapi.com"
+      - "C:/Program Files/Python313/tapi.exe"
+      - "C:/Program Files/Python313/tapi"
+      - "C:/Python312/Scripts/tapi.com"
+      - "C:/Python312/Scripts/tapi.exe"
+      - "C:/Python312/Scripts/tapi"
+      - "C:/Python312/tapi.com"
+      - "C:/Python312/tapi.exe"
+      - "C:/Python312/tapi"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/tapi.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/tapi.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/tapi"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/tapi.com"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/tapi.exe"
+      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/tapi"
+      - "C:/Windows/System32/tapi.com"
+      - "C:/Windows/System32/tapi.exe"
+      - "C:/Windows/System32/tapi"
+      - "C:/Windows/tapi.com"
+      - "C:/Windows/tapi.exe"
+      - "C:/Windows/tapi"
+      - "C:/Windows/System32/wbem/tapi.com"
+      - "C:/Windows/System32/wbem/tapi.exe"
+      - "C:/Windows/System32/wbem/tapi"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/tapi.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/tapi.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/tapi"
+      - "C:/Windows/System32/OpenSSH/tapi.com"
+      - "C:/Windows/System32/OpenSSH/tapi.exe"
+      - "C:/Windows/System32/OpenSSH/tapi"
+      - "C:/ProgramData/chocolatey/bin/tapi.com"
+      - "C:/ProgramData/chocolatey/bin/tapi.exe"
+      - "C:/ProgramData/chocolatey/bin/tapi"
+      - "C:/Program Files/Git/cmd/tapi.com"
+      - "C:/Program Files/Git/cmd/tapi.exe"
+      - "C:/Program Files/Git/cmd/tapi"
+      - "C:/MinGW/bin/tapi.com"
+      - "C:/MinGW/bin/tapi.exe"
+      - "C:/MinGW/bin/tapi"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/tapi.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/tapi.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA app/NvDLISR/tapi"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/tapi.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/tapi.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/tapi"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2024.3.2/tapi.com"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2024.3.2/tapi.exe"
+      - "C:/Program Files/NVIDIA Corporation/Nsight Compute 2024.3.2/tapi"
+      - "C:/Program Files/nodejs/tapi.com"
+      - "C:/Program Files/nodejs/tapi.exe"
+      - "C:/Program Files/nodejs/tapi"
+      - "C:/Program Files/GitHub CLI/tapi.com"
+      - "C:/Program Files/GitHub CLI/tapi.exe"
+      - "C:/Program Files/GitHub CLI/tapi"
+      - "C:/Program Files (x86)/cloudflared/tapi.com"
+      - "C:/Program Files (x86)/cloudflared/tapi.exe"
+      - "C:/Program Files (x86)/cloudflared/tapi"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/tapi.com"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/tapi.exe"
+      - "C:/Program Files/Cloudflare/Cloudflare WARP/tapi"
+      - "C:/Program Files/LLVM/bin/tapi.com"
+      - "C:/Program Files/LLVM/bin/tapi.exe"
+      - "C:/Program Files/LLVM/bin/tapi"
+      - "C:/Program Files/CMake/bin/tapi.com"
+      - "C:/Program Files/CMake/bin/tapi.exe"
+      - "C:/Program Files/CMake/bin/tapi"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WindowsApps/tapi.com"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WindowsApps/tapi.exe"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WindowsApps/tapi"
+      - "C:/Apps/Microsoft VS Code/bin/tapi.com"
+      - "C:/Apps/Microsoft VS Code/bin/tapi.exe"
+      - "C:/Apps/Microsoft VS Code/bin/tapi"
+      - "C:/Apps/gradle-8.4/bin/tapi.com"
+      - "C:/Apps/gradle-8.4/bin/tapi.exe"
+      - "C:/Apps/gradle-8.4/bin/tapi"
+      - "C:/Users/Shihab S Samin/AppData/Local/Android/Sdk/platform-tools/tapi.com"
+      - "C:/Users/Shihab S Samin/AppData/Local/Android/Sdk/platform-tools/tapi.exe"
+      - "C:/Users/Shihab S Samin/AppData/Local/Android/Sdk/platform-tools/tapi"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Ollama/tapi.com"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Ollama/tapi.exe"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Ollama/tapi"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Python/Python310/tapi.com"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Python/Python310/tapi.exe"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Python/Python310/tapi"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Python/Python310/Scripts/tapi.com"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Python/Python310/Scripts/tapi.exe"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Python/Python310/Scripts/tapi"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WindowsApps/python.exe/tapi.com"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WindowsApps/python.exe/tapi.exe"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WindowsApps/python.exe/tapi"
+      - "C:/Users/Shihab S Samin/.lmstudio/bin/tapi.com"
+      - "C:/Users/Shihab S Samin/.lmstudio/bin/tapi.exe"
+      - "C:/Users/Shihab S Samin/.lmstudio/bin/tapi"
+      - "C:/Apps/flutter/bin/tapi.com"
+      - "C:/Apps/flutter/bin/tapi.exe"
+      - "C:/Apps/flutter/bin/tapi"
+      - "C:/Program Files/Java/jdk-21/bin/tapi.com"
+      - "C:/Program Files/Java/jdk-21/bin/tapi.exe"
+      - "C:/Program Files/Java/jdk-21/bin/tapi"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Warp/bin/tapi.com"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Warp/bin/tapi.exe"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Warp/bin/tapi"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/npm/tapi.com"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/npm/tapi.exe"
+      - "C:/Users/Shihab S Samin/AppData/Roaming/npm/tapi"
+      - "C:/Program Files/Tesseract-OCR/tapi.com"
+      - "C:/Program Files/Tesseract-OCR/tapi.exe"
+      - "C:/Program Files/Tesseract-OCR/tapi"
+      - "C:/poppler-25.12.0/Library/bin/tapi.com"
+      - "C:/poppler-25.12.0/Library/bin/tapi.exe"
+      - "C:/poppler-25.12.0/Library/bin/tapi"
+      - "C:/Users/Shihab S Samin/.local/bin/tapi.com"
+      - "C:/Users/Shihab S Samin/.local/bin/tapi.exe"
+      - "C:/Users/Shihab S Samin/.local/bin/tapi"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Antigravity/bin/tapi.com"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Antigravity/bin/tapi.exe"
+      - "C:/Users/Shihab S Samin/AppData/Local/Programs/Antigravity/bin/tapi"
+      - "C:/Apps/emsdk/upstream/emscripten/tapi.com"
+      - "C:/Apps/emsdk/upstream/emscripten/tapi.exe"
+      - "C:/Apps/emsdk/upstream/emscripten/tapi"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WinGet/Links/tapi.com"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WinGet/Links/tapi.exe"
+      - "C:/Users/Shihab S Samin/AppData/Local/Microsoft/WinGet/Links/tapi"
+      - "C:/raylib/w64devkit/bin/tapi.com"
+      - "C:/raylib/w64devkit/bin/tapi.exe"
+      - "C:/raylib/w64devkit/bin/tapi"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\Shihab S Samin\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Apps\\flutter\\bin\\cache\\dart-sdk\\bin\\"
+        - "C:\\Python314\\Scripts\\"
+        - "C:\\Python314\\"
+        - "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.7.6-hotspot\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\bin"
+        - "C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v12.6\\libnvvp"
+        - "C:\\Program Files\\Python313\\Scripts\\"
+        - "C:\\Program Files\\Python313\\"
+        - "C:\\Python312\\Scripts\\"
+        - "C:\\Python312\\"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\MinGW\\bin"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA app\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2024.3.2\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\GitHub CLI\\"
+        - "C:\\Program Files (x86)\\cloudflared\\"
+        - "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\"
+        - "C:\\Program Files\\LLVM\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Apps\\Microsoft VS Code\\bin"
+        - "C:\\Apps\\gradle-8.4\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Android\\Sdk\\platform-tools"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Python\\Python310\\Scripts\\"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe"
+        - "C:\\Users\\Shihab S Samin\\.lmstudio\\bin"
+        - "C:\\Apps\\flutter\\bin"
+        - "C:\\Program Files\\Java\\jdk-21\\bin"
+        - "C:\\MinGW\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Warp\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Roaming\\npm"
+        - "C:\\Program Files\\Tesseract-OCR\\"
+        - "C:\\poppler-25.12.0\\Library\\bin"
+        - "C:\\Users\\Shihab S Samin\\.local\\bin"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Apps\\emsdk\\upstream\\emscripten"
+        - "C:\\Users\\Shihab S Samin\\AppData\\Local\\Microsoft\\WinGet\\Links"
+        - "C:\\msys64\\ucrt64\\bin"
+        - "C:\\raylib\\w64devkit\\bin"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "C:/project/Chess game/build/CMakeFiles/CMakeScratch/TryCompile-8tcj49"
+      binary: "C:/project/Chess game/build/CMakeFiles/CMakeScratch/TryCompile-8tcj49"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: ""
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/project/Chess game/build/CMakeFiles/CMakeScratch/TryCompile-8tcj49'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/cmake.exe -E env VERBOSE=1 C:/raylib/w64devkit/bin/mingw32-make.exe -f Makefile cmTC_cb04b/fast
+        make  -f CMakeFiles\\cmTC_cb04b.dir\\build.make CMakeFiles/cmTC_cb04b.dir/build
+        make[1]: Entering directory 'C:/project/Chess game/build/CMakeFiles/CMakeScratch/TryCompile-8tcj49'
+        Building CXX object CMakeFiles/cmTC_cb04b.dir/CMakeCXXCompilerABI.cpp.obj
+        C:\\msys64\\ucrt64\\bin\\g++.exe    -o CMakeFiles\\cmTC_cb04b.dir\\CMakeCXXCompilerABI.cpp.obj -c C:\\msys64\\ucrt64\\share\\cmake\\Modules\\CMakeCXXCompilerABI.cpp
+        make[1]: *** [CMakeFiles\\cmTC_cb04b.dir\\build.make:80: CMakeFiles/cmTC_cb04b.dir/CMakeCXXCompilerABI.cpp.obj] Error 1
+        make[1]: Leaving directory 'C:/project/Chess game/build/CMakeFiles/CMakeScratch/TryCompile-8tcj49'
+        make: *** [Makefile:133: cmTC_cb04b/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeTestCXXCompiler.cmake:56 (try_compile)"
+      - "CMakeLists.txt:3 (project)"
+    checks:
+      - "Check for working CXX compiler: C:/msys64/ucrt64/bin/g++.exe"
+    directories:
+      source: "C:/project/Chess game/build/CMakeFiles/CMakeScratch/TryCompile-1vl1gq"
+      binary: "C:/project/Chess game/build/CMakeFiles/CMakeScratch/TryCompile-1vl1gq"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: ""
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_COMPILER_WORKS"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/project/Chess game/build/CMakeFiles/CMakeScratch/TryCompile-1vl1gq'
+        
+        Run Build Command(s): C:/msys64/ucrt64/bin/cmake.exe -E env VERBOSE=1 C:/raylib/w64devkit/bin/mingw32-make.exe -f Makefile cmTC_63535/fast
+        make  -f CMakeFiles\\cmTC_63535.dir\\build.make CMakeFiles/cmTC_63535.dir/build
+        make[1]: Entering directory 'C:/project/Chess game/build/CMakeFiles/CMakeScratch/TryCompile-1vl1gq'
+        Building CXX object CMakeFiles/cmTC_63535.dir/testCXXCompiler.cxx.obj
+        C:\\msys64\\ucrt64\\bin\\g++.exe    -o CMakeFiles\\cmTC_63535.dir\\testCXXCompiler.cxx.obj -c "C:\\project\\Chess game\\build\\CMakeFiles\\CMakeScratch\\TryCompile-1vl1gq\\testCXXCompiler.cxx"
+        make[1]: *** [CMakeFiles\\cmTC_63535.dir\\build.make:80: CMakeFiles/cmTC_63535.dir/testCXXCompiler.cxx.obj] Error 1
+        make[1]: Leaving directory 'C:/project/Chess game/build/CMakeFiles/CMakeScratch/TryCompile-1vl1gq'
+        make: *** [Makefile:133: cmTC_63535/fast] Error 2
+        
+      exitCode: 2
+...
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
       - "C:/raylib/w64devkit/share/cmake-4.3/Modules/CMakeDetermineSystem.cmake:212 (message)"
       - "CMakeLists.txt:3 (project)"
     message: |
@@ -3108,8 +6198,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "C:/project/Chess game/build/CMakeFiles/CMakeScratch/TryCompile-qct4r6"
-      binary: "C:/project/Chess game/build/CMakeFiles/CMakeScratch/TryCompile-qct4r6"
+      source: "C:/project/Chess game/build/CMakeFiles/CMakeScratch/TryCompile-5ky3xv"
+      binary: "C:/project/Chess game/build/CMakeFiles/CMakeScratch/TryCompile-5ky3xv"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -3120,10 +6210,10 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: 'C:/project/Chess game/build/CMakeFiles/CMakeScratch/TryCompile-qct4r6'
+        Change Dir: 'C:/project/Chess game/build/CMakeFiles/CMakeScratch/TryCompile-5ky3xv'
         
-        Run Build Command(s): C:/raylib/w64devkit/bin/ninja.exe -v cmTC_60aca
-        [1/2] C:\\raylib\\w64devkit\\bin\\g++.exe   -v -o CMakeFiles/cmTC_60aca.dir/CMakeCXXCompilerABI.cpp.obj -c C:/raylib/w64devkit/share/cmake-4.3/Modules/CMakeCXXCompilerABI.cpp
+        Run Build Command(s): C:/raylib/w64devkit/bin/ninja.exe -v cmTC_ae4ec
+        [1/2] C:\\raylib\\w64devkit\\bin\\g++.exe   -v -o CMakeFiles/cmTC_ae4ec.dir/CMakeCXXCompilerABI.cpp.obj -c C:/raylib/w64devkit/share/cmake-4.3/Modules/CMakeCXXCompilerABI.cpp
         Using built-in specs.
         COLLECT_GCC=C:\\raylib\\w64devkit\\bin\\g++.exe
         Target: x86_64-w64-mingw32
@@ -3131,8 +6221,8 @@ events:
         Thread model: posix
         Supported LTO compression algorithms: zlib
         gcc version 15.2.0 (GCC) 
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_60aca.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_60aca.dir/'
-         C:/raylib/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/cc1plus.exe -quiet -v -iprefix C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/ -isysroot C:/raylib/w64devkit/bin/../../w64devkit -D_REENTRANT C:/raylib/w64devkit/share/cmake-4.3/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_60aca.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o C:\\Users\\SHIHAB~1\\AppData\\Local\\Temp\\cc4NKG8e.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ae4ec.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ae4ec.dir/'
+         C:/raylib/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/cc1plus.exe -quiet -v -iprefix C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/ -isysroot C:/raylib/w64devkit/bin/../../w64devkit -D_REENTRANT C:/raylib/w64devkit/share/cmake-4.3/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_ae4ec.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o C:\\Users\\SHIHAB~1\\AppData\\Local\\Temp\\ccFiMT15.s
         GNU C++17 (GCC) version 15.2.0 (x86_64-w64-mingw32)
         	compiled by GNU C version 15.2.0, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.4.0, isl version none
         GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
@@ -3153,13 +6243,13 @@ events:
          C:/raylib/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include
         End of search list.
         Compiler executable checksum: 1a45d061e7cbead691cb8bf7a55f39c1
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_60aca.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_60aca.dir/'
-         as -v -o CMakeFiles/cmTC_60aca.dir/CMakeCXXCompilerABI.cpp.obj C:\\Users\\SHIHAB~1\\AppData\\Local\\Temp\\cc4NKG8e.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ae4ec.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ae4ec.dir/'
+         as -v -o CMakeFiles/cmTC_ae4ec.dir/CMakeCXXCompilerABI.cpp.obj C:\\Users\\SHIHAB~1\\AppData\\Local\\Temp\\ccFiMT15.s
         GNU assembler version 2.46.0 (x86_64-w64-mingw32) using BFD version (GNU Binutils) 2.46.0.20260210
         COMPILER_PATH=C:/raylib/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/;C:/raylib/w64devkit/bin/../libexec/gcc/
         LIBRARY_PATH=C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/;C:/raylib/w64devkit/bin/../lib/gcc/;C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/;C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_60aca.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_60aca.dir/CMakeCXXCompilerABI.cpp.'
-        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\raylib\\w64devkit\\bin\\g++.exe  -v -Wl,-v CMakeFiles/cmTC_60aca.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_60aca.exe -Wl,--out-implib,libcmTC_60aca.dll.a -Wl,--major-image-version,0,--minor-image-version,0   && cd ."
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ae4ec.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ae4ec.dir/CMakeCXXCompilerABI.cpp.'
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\raylib\\w64devkit\\bin\\g++.exe  -v -Wl,-v CMakeFiles/cmTC_ae4ec.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_ae4ec.exe -Wl,--out-implib,libcmTC_ae4ec.dll.a -Wl,--major-image-version,0,--minor-image-version,0   && cd ."
         Using built-in specs.
         COLLECT_GCC=C:\\raylib\\w64devkit\\bin\\g++.exe
         COLLECT_LTO_WRAPPER=C:/raylib/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe
@@ -3170,12 +6260,12 @@ events:
         gcc version 15.2.0 (GCC) 
         COMPILER_PATH=C:/raylib/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/;C:/raylib/w64devkit/bin/../libexec/gcc/
         LIBRARY_PATH=C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/;C:/raylib/w64devkit/bin/../lib/gcc/;C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/;C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_60aca.exe' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_60aca.'
-         C:/raylib/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/collect2.exe --sysroot=C:/raylib/w64devkit/bin/../../w64devkit -m i386pep -Bdynamic -o cmTC_60aca.exe C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/crt2.o C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0 -LC:/raylib/w64devkit/bin/../lib/gcc -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../.. -v CMakeFiles/cmTC_60aca.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_60aca.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_ae4ec.exe' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_ae4ec.'
+         C:/raylib/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/collect2.exe --sysroot=C:/raylib/w64devkit/bin/../../w64devkit -m i386pep -Bdynamic -o cmTC_ae4ec.exe C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/crt2.o C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0 -LC:/raylib/w64devkit/bin/../lib/gcc -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../.. -v CMakeFiles/cmTC_ae4ec.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_ae4ec.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o
         collect2 version 15.2.0
-        C:\\raylib\\w64devkit\\bin/ld.exe --sysroot=C:/raylib/w64devkit/bin/../../w64devkit -m i386pep -Bdynamic -o cmTC_60aca.exe C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/crt2.o C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0 -LC:/raylib/w64devkit/bin/../lib/gcc -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../.. -v CMakeFiles/cmTC_60aca.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_60aca.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o
+        C:\\raylib\\w64devkit\\bin/ld.exe --sysroot=C:/raylib/w64devkit/bin/../../w64devkit -m i386pep -Bdynamic -o cmTC_ae4ec.exe C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/crt2.o C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0 -LC:/raylib/w64devkit/bin/../lib/gcc -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../.. -v CMakeFiles/cmTC_ae4ec.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_ae4ec.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o
         GNU ld (GNU Binutils) 2.46.0.20260210
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_60aca.exe' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_60aca.'
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_ae4ec.exe' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_ae4ec.'
         
       exitCode: 0
   -
@@ -3214,10 +6304,10 @@ events:
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
-        ignore line: [Change Dir: 'C:/project/Chess game/build/CMakeFiles/CMakeScratch/TryCompile-qct4r6']
+        ignore line: [Change Dir: 'C:/project/Chess game/build/CMakeFiles/CMakeScratch/TryCompile-5ky3xv']
         ignore line: []
-        ignore line: [Run Build Command(s): C:/raylib/w64devkit/bin/ninja.exe -v cmTC_60aca]
-        ignore line: [[1/2] C:\\raylib\\w64devkit\\bin\\g++.exe   -v -o CMakeFiles/cmTC_60aca.dir/CMakeCXXCompilerABI.cpp.obj -c C:/raylib/w64devkit/share/cmake-4.3/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Run Build Command(s): C:/raylib/w64devkit/bin/ninja.exe -v cmTC_ae4ec]
+        ignore line: [[1/2] C:\\raylib\\w64devkit\\bin\\g++.exe   -v -o CMakeFiles/cmTC_ae4ec.dir/CMakeCXXCompilerABI.cpp.obj -c C:/raylib/w64devkit/share/cmake-4.3/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=C:\\raylib\\w64devkit\\bin\\g++.exe]
         ignore line: [Target: x86_64-w64-mingw32]
@@ -3225,8 +6315,8 @@ events:
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib]
         ignore line: [gcc version 15.2.0 (GCC) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_60aca.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_60aca.dir/']
-        ignore line: [ C:/raylib/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/cc1plus.exe -quiet -v -iprefix C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/ -isysroot C:/raylib/w64devkit/bin/../../w64devkit -D_REENTRANT C:/raylib/w64devkit/share/cmake-4.3/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_60aca.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o C:\\Users\\SHIHAB~1\\AppData\\Local\\Temp\\cc4NKG8e.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ae4ec.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ae4ec.dir/']
+        ignore line: [ C:/raylib/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/cc1plus.exe -quiet -v -iprefix C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/ -isysroot C:/raylib/w64devkit/bin/../../w64devkit -D_REENTRANT C:/raylib/w64devkit/share/cmake-4.3/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_ae4ec.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o C:\\Users\\SHIHAB~1\\AppData\\Local\\Temp\\ccFiMT15.s]
         ignore line: [GNU C++17 (GCC) version 15.2.0 (x86_64-w64-mingw32)]
         ignore line: [	compiled by GNU C version 15.2.0  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.4.0  isl version none]
         ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
@@ -3247,8 +6337,8 @@ events:
         ignore line: [ C:/raylib/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../include]
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: 1a45d061e7cbead691cb8bf7a55f39c1]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_60aca.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_60aca.dir/']
-        ignore line: [ as -v -o CMakeFiles/cmTC_60aca.dir/CMakeCXXCompilerABI.cpp.obj C:\\Users\\SHIHAB~1\\AppData\\Local\\Temp\\cc4NKG8e.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ae4ec.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ae4ec.dir/']
+        ignore line: [ as -v -o CMakeFiles/cmTC_ae4ec.dir/CMakeCXXCompilerABI.cpp.obj C:\\Users\\SHIHAB~1\\AppData\\Local\\Temp\\ccFiMT15.s]
         ignore line: [GNU assembler version 2.46.0 (x86_64-w64-mingw32) using BFD version (GNU Binutils) 2.46.0.20260210]
         ignore line: [COMPILER_PATH=C:/raylib/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/]
         ignore line: [C:/raylib/w64devkit/bin/../libexec/gcc/]
@@ -3256,8 +6346,8 @@ events:
         ignore line: [C:/raylib/w64devkit/bin/../lib/gcc/]
         ignore line: [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/]
         ignore line: [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_60aca.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_60aca.dir/CMakeCXXCompilerABI.cpp.']
-        ignore line: [[2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\raylib\\w64devkit\\bin\\g++.exe  -v -Wl -v CMakeFiles/cmTC_60aca.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_60aca.exe -Wl --out-implib libcmTC_60aca.dll.a -Wl --major-image-version 0 --minor-image-version 0   && cd ."]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ae4ec.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ae4ec.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [[2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\raylib\\w64devkit\\bin\\g++.exe  -v -Wl -v CMakeFiles/cmTC_ae4ec.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_ae4ec.exe -Wl --out-implib libcmTC_ae4ec.dll.a -Wl --major-image-version 0 --minor-image-version 0   && cd ."]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=C:\\raylib\\w64devkit\\bin\\g++.exe]
         ignore line: [COLLECT_LTO_WRAPPER=C:/raylib/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/lto-wrapper.exe]
@@ -3272,15 +6362,15 @@ events:
         ignore line: [C:/raylib/w64devkit/bin/../lib/gcc/]
         ignore line: [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/]
         ignore line: [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_60aca.exe' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_60aca.']
-        link line: [ C:/raylib/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/collect2.exe --sysroot=C:/raylib/w64devkit/bin/../../w64devkit -m i386pep -Bdynamic -o cmTC_60aca.exe C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/crt2.o C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0 -LC:/raylib/w64devkit/bin/../lib/gcc -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../.. -v CMakeFiles/cmTC_60aca.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_60aca.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_ae4ec.exe' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_ae4ec.']
+        link line: [ C:/raylib/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/collect2.exe --sysroot=C:/raylib/w64devkit/bin/../../w64devkit -m i386pep -Bdynamic -o cmTC_ae4ec.exe C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/crt2.o C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0 -LC:/raylib/w64devkit/bin/../lib/gcc -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../.. -v CMakeFiles/cmTC_ae4ec.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_ae4ec.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o]
           arg [C:/raylib/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/15.2.0/collect2.exe] ==> ignore
           arg [--sysroot=C:/raylib/w64devkit/bin/../../w64devkit] ==> ignore
           arg [-m] ==> ignore
           arg [i386pep] ==> ignore
           arg [-Bdynamic] ==> search dynamic
           arg [-o] ==> ignore
-          arg [cmTC_60aca.exe] ==> ignore
+          arg [cmTC_ae4ec.exe] ==> ignore
           arg [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/crt2.o] ==> obj [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/crt2.o]
           arg [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o] ==> obj [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o]
           arg [-LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0] ==> dir [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0]
@@ -3288,9 +6378,9 @@ events:
           arg [-LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib] ==> dir [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib]
           arg [-LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../..] ==> dir [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../..]
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_60aca.dir/CMakeCXXCompilerABI.cpp.obj] ==> ignore
+          arg [CMakeFiles/cmTC_ae4ec.dir/CMakeCXXCompilerABI.cpp.obj] ==> ignore
           arg [--out-implib] ==> ignore
-          arg [libcmTC_60aca.dll.a] ==> ignore
+          arg [libcmTC_ae4ec.dll.a] ==> ignore
           arg [--major-image-version] ==> ignore
           arg [0] ==> ignore
           arg [--minor-image-version] ==> ignore
@@ -3313,7 +6403,7 @@ events:
           arg [-lkernel32] ==> lib [kernel32]
           arg [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o] ==> obj [C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o]
         ignore line: [collect2 version 15.2.0]
-        ignore line: [C:\\raylib\\w64devkit\\bin/ld.exe --sysroot=C:/raylib/w64devkit/bin/../../w64devkit -m i386pep -Bdynamic -o cmTC_60aca.exe C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/crt2.o C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0 -LC:/raylib/w64devkit/bin/../lib/gcc -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../.. -v CMakeFiles/cmTC_60aca.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_60aca.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o]
+        ignore line: [C:\\raylib\\w64devkit\\bin/ld.exe --sysroot=C:/raylib/w64devkit/bin/../../w64devkit -m i386pep -Bdynamic -o cmTC_ae4ec.exe C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib/crt2.o C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtbegin.o -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0 -LC:/raylib/w64devkit/bin/../lib/gcc -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../lib -LC:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../.. -v CMakeFiles/cmTC_ae4ec.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_ae4ec.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/raylib/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/crtend.o]
         linker tool for 'CXX': C:/raylib/w64devkit/bin/ld.exe
         remove lib [msvcrt]
         remove lib [msvcrt]

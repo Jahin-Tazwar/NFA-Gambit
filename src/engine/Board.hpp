@@ -3,6 +3,9 @@
 #include <iostream>
 #include <memory>
 #include <optional>
+#include <algorithm>
+#include <cstdint>
+#include <random>
 
 #include "Piece.hpp"
 
@@ -60,4 +63,9 @@ class Board {
 
         // Console board
         void printBoard() const;
+
+        // Chess AI
+        int eval(); // Evaluates the board
+        Move getBestMove(int depth);
+        int minimax(int depth, int alpha, int beta);
 };

@@ -56,6 +56,7 @@ target_link_directories(chess-game PRIVATE C:/raylib/w64devkit/lib)
 # -------------------------
 if (WIN32)
     target_link_libraries(chess-game PRIVATE raylib winmm gdi32 opengl32)
+    target_link_options(chess-game PRIVATE -mwindows)
 endif()
 
 # -------------------------

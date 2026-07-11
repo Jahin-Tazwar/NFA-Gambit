@@ -7,6 +7,86 @@ struct PieceSetup {
     PieceColor  color;
 };
 
+// In white perspective
+static const std::vector<int> pawnIdealSquares = {
+    0,  0,  0,  0,  0,  0,  0,  0,
+    50, 50, 50, 50, 50, 50, 50, 50,
+    10, 10, 20, 30, 30, 20, 10, 10,
+    5,  5, 10, 25, 25, 10,  5,  5,
+    0,  0,  0, 20, 20,  0,  0,  0,
+    5, -5,-10,  0,  0,-10, -5,  5,
+    5, 10, 10,-20,-20, 10, 10,  5,
+    0,  0,  0,  0,  0,  0,  0,  0
+};
+
+static const std::vector<int>  knightIdealSquares = {
+    -50,-40,-30,-30,-30,-30,-40,-50,
+    -40,-20,  0,  0,  0,  0,-20,-40,
+    -30,  0, 10, 15, 15, 10,  0,-30,
+    -30,  5, 15, 20, 20, 15,  5,-30,
+    -30,  0, 15, 20, 20, 15,  0,-30,
+    -30,  5, 10, 15, 15, 10,  5,-30,
+    -40,-20,  0,  5,  5,  0,-20,-40,
+    -50,-40,-30,-30,-30,-30,-40,-50
+};
+
+static const std::vector<int>  bishopIdealSquares = {
+    -20,-10,-10,-10,-10,-10,-10,-20,
+    -10,  0,  0,  0,  0,  0,  0,-10,
+    -10,  0,  5, 10, 10,  5,  0,-10,
+    -10,  5,  5, 10, 10,  5,  5,-10,
+    -10,  0, 10, 10, 10, 10,  0,-10,
+    -10, 10, 10, 10, 10, 10, 10,-10,
+    -10,  5,  0,  0,  0,  0,  5,-10,
+    -20,-10,-10,-10,-10,-10,-10,-20
+};
+
+static const std::vector<int>  rookIdealSquares = {
+    0,  0,  0,  0,  0,  0,  0,  0,
+    5, 10, 10, 10, 10, 10, 10,  5,
+    -5,  0,  0,  0,  0,  0,  0, -5,
+    -5,  0,  0,  0,  0,  0,  0, -5,
+    -5,  0,  0,  0,  0,  0,  0, -5,
+    -5,  0,  0,  0,  0,  0,  0, -5,
+    -5,  0,  0,  0,  0,  0,  0, -5,
+    0,  0,  0,  5,  5,  0,  0,  0
+};
+
+static const std::vector<int>  queenIdealSquares = {
+    -20,-10,-10, -5, -5,-10,-10,-20,
+    -10,  0,  0,  0,  0,  0,  0,-10,
+    -10,  0,  5,  5,  5,  5,  0,-10,
+    -5,  0,  5,  5,  5,  5,  0, -5,
+    0,  0,  5,  5,  5,  5,  0, -5,
+    -10,  5,  5,  5,  5,  5,  0,-10,
+    -10,  0,  5,  0,  0,  0,  0,-10,
+    -20,-10,-10, -5, -5,-10,-10,-20
+};
+
+// Mid Game
+static const std::vector<int>  kingIdealSquaresMid = {
+    -30,-40,-40,-50,-50,-40,-40,-30,
+    -30,-40,-40,-50,-50,-40,-40,-30,
+    -30,-40,-40,-50,-50,-40,-40,-30,
+    -30,-40,-40,-50,-50,-40,-40,-30,
+    -20,-30,-30,-40,-40,-30,-30,-20,
+    -10,-20,-20,-20,-20,-20,-20,-10,
+    20, 20,  0,  0,  0,  0, 20, 20,
+    20, 30, 10,  0,  0, 10, 30, 20
+};
+
+// End game
+static const std::vector<int>  kingIdealSquaresEnd = {
+    -50,-40,-30,-20,-20,-30,-40,-50,
+    -30,-20,-10,  0,  0,-10,-20,-30,
+    -30,-10, 20, 30, 30, 20,-10,-30,
+    -30,-10, 30, 40, 40, 30,-10,-30,
+    -30,-10, 30, 40, 40, 30,-10,-30,
+    -30,-10, 20, 30, 30, 20,-10,-30,
+    -30,-30,  0,  0,  0,  0,-30,-30,
+    -50,-30,-30,-30,-30,-30,-30,-50
+};
+
 PieceSetup setup[32] = {
     // White pieces
     {Square::a1, PieceType::Rook,   PieceColor ::White},
@@ -59,16 +139,17 @@ std::unique_ptr<Piece> createPiece(PieceType type, PieceColor  color) {
     }
 }
 
-
 Board::Board() : m_activeColor(PieceColor ::White),
                 m_whiteCastleQueenside(true),
                 m_whiteCastleKingside(true),
                 m_blackCastleKingside(true),
                 m_blackCastleQueenside(true),
                 en_passant_square(std::nullopt)
-{
 
+{
+    
 }
+
 
 void Board::placePiece(PieceType type, PieceColor  color, Square square) {
     m_square[toInt(square)] = createPiece(type, color);
@@ -544,4 +625,167 @@ void Board::undoLastMove() {
     undoMove(lastHistory.move, lastHistory.undoInfo);
     
     moveHistory.pop_back();
+}
+
+// for white pieces rank flip
+int mirrorSquare(int square) {
+    int file = getFile(square);
+    int rank = getRank(square);
+    
+    rank = 7 - rank;
+
+    return getSquare(rank, file);
+}
+
+// Chess AI
+int Board::eval() {
+    int score = 0;
+
+    // For game phases
+    int currentEval = 0;
+    for(int square = 0; square < 64; square++) {
+        const Piece* piece = getPieceAt(square);
+        if(piece == nullptr) continue;
+        
+        PieceType type = piece -> getType();
+        if(type == PieceType::King || type == PieceType::Pawn) continue;
+
+        if(type == PieceType::Queen) currentEval += 900;
+        else if(type == PieceType::Rook) currentEval += 500;
+        else if(type == PieceType::Knight || type == PieceType::Bishop) currentEval += 300;
+    }
+
+    for(int square = 0; square < 64; square++) {
+        const Piece* piece = getPieceAt(square);
+        if(piece == nullptr) continue;
+
+        switch(piece -> getType()) {
+            case PieceType::Pawn: 
+                if(piece -> getColor() == PieceColor::White) score += pawnIdealSquares[mirrorSquare(square)] + 100;
+                else score -= pawnIdealSquares[square] + 100;
+
+                break;
+            case PieceType::Knight: 
+                if(piece -> getColor() == PieceColor::White) score += knightIdealSquares[mirrorSquare(square)] + 300;
+                else score -= knightIdealSquares[square] + 300;
+
+                break;
+            case PieceType::Bishop: 
+                if(piece -> getColor() == PieceColor::White) score += bishopIdealSquares[mirrorSquare(square)] + 300;
+                else score -= bishopIdealSquares[square] + 300;
+
+                break;
+            case PieceType::Rook: 
+                if(piece -> getColor() == PieceColor::White) score += rookIdealSquares[mirrorSquare(square)] + 500;
+                else score -= rookIdealSquares[square] + 500;
+
+                break;
+            case PieceType::Queen: 
+                if(piece -> getColor() == PieceColor::White) score += queenIdealSquares[mirrorSquare(square)] + 900;
+                else score -= queenIdealSquares[square] + 900;
+
+                break;
+            case PieceType::King:
+                
+                if(currentEval < 1300) { // Endgame threshold
+                    if(piece -> getColor() == PieceColor::White) score += kingIdealSquaresEnd[mirrorSquare(square)];
+                    else score -= kingIdealSquaresEnd[square];
+                }else {
+                    if(piece -> getColor() == PieceColor::White) score += kingIdealSquaresMid[mirrorSquare(square)];
+                    else score -= kingIdealSquaresMid[square];
+                }
+
+                break;
+        }
+    }
+
+    return score;
+}
+
+
+// Returns which move leads to the best position
+Move Board::getBestMove(int depth) {
+    std::vector<Move> legalMoves = getLegalMoves(getActiveColor());
+
+    int bestScore = INT_MAX; // Assuming black is AI
+    Move bestMove = legalMoves[0];
+
+    for(Move& move : legalMoves) {
+        UndoInfo undoInfo = makeMove(move);
+        int score = minimax(depth - 1, INT_MIN, INT_MAX);
+        undoMove(move, undoInfo);
+
+        if(score < bestScore) {
+            bestScore = score;
+            bestMove = move;
+        }
+    }
+
+    return bestMove;
+}
+
+// Returns how good a position is
+// alpha is the best score White has guaranteed so far
+// beta the best score Black has guaranteed so far 
+
+int Board::minimax(int depth, int alpha, int beta) {
+    if(depth == 0) return eval();
+    UndoInfo undoInfo;
+    int final;
+
+    std::vector<Move> legalMoves = getLegalMoves(getActiveColor());
+
+    if(legalMoves.empty()){
+        if(isCheckMate(getActiveColor()) && getActiveColor() == PieceColor::White) final = INT_MIN;
+        else if(isCheckMate(getActiveColor()) && getActiveColor() == PieceColor::Black) final = INT_MAX;
+
+        if(isStalemate(getActiveColor())) final = 0;
+
+        return final;
+    }
+
+    // Move ordering
+    std::sort(legalMoves.begin(), legalMoves.end(), [&](const Move& a, const Move& b) {
+        const Piece* aEnd = getPieceAt(a.end_square);
+        const Piece* bEnd = getPieceAt(b.end_square);
+
+        const Piece* aStart = getPieceAt(a.start_square);
+        const Piece* bStart = getPieceAt(b.start_square);
+
+        // MVV-LVA (Most Valuable Victim - Least Valuable Attacker)
+        if(aEnd != nullptr && bEnd != nullptr) {
+            const int pieceValues[6] = {100, 300, 300, 500, 900, 0}; // P, N, B, R, Q, K
+
+            int aScore = pieceValues[static_cast<int> (aEnd -> getType())] - pieceValues[static_cast<int> (aStart -> getType())];
+            int bScore = pieceValues[static_cast<int> (bEnd -> getType())] - pieceValues[static_cast<int> (bStart -> getType())];
+
+            if(aScore > bScore) return true;
+        }
+
+        if(aEnd != nullptr && bEnd == nullptr) return true;
+
+        return false;
+    });
+    
+    for(Move& move : legalMoves) {
+        if(alpha >= beta) break; // Pruning
+
+        PieceColor current = getActiveColor();
+
+        // Make move
+        undoInfo = makeMove(move);
+
+        int score = minimax(depth - 1, alpha, beta);
+
+        if(current == PieceColor::White && score > alpha) alpha = score;
+        else if(current == PieceColor::Black && score < beta) beta = score;
+
+        // Undo move
+        undoMove(move, undoInfo);
+    }
+
+    if(getActiveColor() == PieceColor::White) final = alpha;
+    else final = beta;
+
+    return final;
 }

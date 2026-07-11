@@ -114,6 +114,7 @@ build CMakeFiles/chess-game.dir/src/gui/Assets.cpp.obj: CXX_COMPILER__chess-game
 build chess-game.exe: CXX_EXECUTABLE_LINKER__chess-game_Debug CMakeFiles/chess-game.dir/src/main.cpp.obj CMakeFiles/chess-game.dir/src/engine/Piece.cpp.obj CMakeFiles/chess-game.dir/src/engine/Board.cpp.obj CMakeFiles/chess-game.dir/src/engine/Move.cpp.obj CMakeFiles/chess-game.dir/src/gui/Window.cpp.obj CMakeFiles/chess-game.dir/src/gui/Assets.cpp.obj
   CONFIG = Debug
   FLAGS = -g
+  LINK_FLAGS = -mwindows
   LINK_LIBRARIES = -lraylib  -lwinmm  -lgdi32  -lopengl32  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   OBJECT_DIR = CMakeFiles\chess-game.dir
   POST_BUILD = cd .

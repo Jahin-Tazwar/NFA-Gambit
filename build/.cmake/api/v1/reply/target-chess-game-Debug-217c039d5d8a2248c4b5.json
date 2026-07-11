@@ -14,6 +14,7 @@
 		"commands" : 
 		[
 			"add_executable",
+			"target_link_options",
 			"target_link_libraries",
 			"target_compile_options",
 			"target_include_directories"
@@ -36,17 +37,23 @@
 			{
 				"command" : 1,
 				"file" : 0,
-				"line" : 58,
+				"line" : 59,
 				"parent" : 0
 			},
 			{
 				"command" : 2,
 				"file" : 0,
-				"line" : 68,
+				"line" : 58,
 				"parent" : 0
 			},
 			{
 				"command" : 3,
+				"file" : 0,
+				"line" : 69,
+				"parent" : 0
+			},
+			{
+				"command" : 4,
 				"file" : 0,
 				"line" : 41,
 				"parent" : 0
@@ -67,30 +74,30 @@
 					"fragment" : "-g -std=gnu++17"
 				},
 				{
-					"backtrace" : 3,
+					"backtrace" : 4,
 					"fragment" : "-Wall"
 				},
 				{
-					"backtrace" : 3,
+					"backtrace" : 4,
 					"fragment" : "-Wextra"
 				},
 				{
-					"backtrace" : 3,
+					"backtrace" : 4,
 					"fragment" : "-Wpedantic"
 				}
 			],
 			"includes" : 
 			[
 				{
-					"backtrace" : 4,
+					"backtrace" : 5,
 					"path" : "C:/project/Chess game/src"
 				},
 				{
-					"backtrace" : 4,
+					"backtrace" : 5,
 					"path" : "C:/project/Chess game/src/engine"
 				},
 				{
-					"backtrace" : 4,
+					"backtrace" : 5,
 					"path" : "C:/project/Chess game/src/gui"
 				}
 			],
@@ -125,21 +132,26 @@
 			},
 			{
 				"backtrace" : 2,
+				"fragment" : "-mwindows",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 3,
 				"fragment" : "-lraylib",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 2,
+				"backtrace" : 3,
 				"fragment" : "-lwinmm",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 2,
+				"backtrace" : 3,
 				"fragment" : "-lgdi32",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 2,
+				"backtrace" : 3,
 				"fragment" : "-lopengl32",
 				"role" : "libraries"
 			},
@@ -153,19 +165,19 @@
 	"linkLibraries" : 
 	[
 		{
-			"backtrace" : 2,
+			"backtrace" : 3,
 			"fragment" : "raylib"
 		},
 		{
-			"backtrace" : 2,
+			"backtrace" : 3,
 			"fragment" : "winmm"
 		},
 		{
-			"backtrace" : 2,
+			"backtrace" : 3,
 			"fragment" : "gdi32"
 		},
 		{
-			"backtrace" : 2,
+			"backtrace" : 3,
 			"fragment" : "opengl32"
 		}
 	],
