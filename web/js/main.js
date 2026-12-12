@@ -115,7 +115,8 @@ function heroEnter() {
   const title = $('[data-hero-title]');
   const split = SplitText.create(title.querySelectorAll('.hero__line'), { type: 'chars', mask: 'chars' });
   const tl = gsap.timeline({ defaults: { ease: 'expo.out' } });
-  tl.from(split.chars, { yPercent: 115, rotate: 8, duration: 1.4, stagger: 0.045 })
+  // The mask clips the italic overhang, so restore the plain text once the letters land
+  tl.from(split.chars, { yPercent: 115, rotate: 8, duration: 1.4, stagger: 0.045, onComplete: () => split.revert() })
     .from('[data-hero]', { y: 24, autoAlpha: 0, duration: 1, stagger: 0.1 }, 0.35)
     .from('#hero-gl', { autoAlpha: 0, scale: 1.06, duration: 2.2, ease: 'power2.out' }, 0);
 }
@@ -206,27 +207,6 @@ function nav() {
   ['why', 'journey', 'inside', 'play'].forEach((id) => io.observe(document.getElementById(id)));
 }
 
-/* ---------- Pointer niceties ---------- */
-function pointerFx() {
-  if (reduced || matchMedia('(hover: none)').matches) return;
-  $$('[data-magnetic]').forEach((el) => {
-    el.addEventListener('pointermove', (e) => {
-      const r = el.getBoundingClientRect();
-      const x = (e.clientX - r.left - r.width / 2) * 0.18, y = (e.clientY - r.top - r.height / 2) * 0.28;
-      el.style.translate = `${x}px ${y}px`;
-    });
-    el.addEventListener('pointerleave', () => { el.style.translate = ''; });
-  });
-  $$('.phase, .lab__card, .road__col, .arch__node').forEach((el) => {
-    el.classList.add('has-spot');
-    el.addEventListener('pointermove', (e) => {
-      const r = el.getBoundingClientRect();
-      el.style.setProperty('--mx', `${e.clientX - r.left}px`);
-      el.style.setProperty('--my', `${e.clientY - r.top}px`);
-    });
-  });
-}
-
 /* ---------- Go ---------- */
 function whenGsap() {
   return new Promise((res) => {
@@ -237,7 +217,6 @@ function whenGsap() {
 
 (async () => {
   nav();
-  pointerFx();
   hero();
   await whenGsap();
   if (window.gsap) gsap.registerPlugin(ScrollTrigger, SplitText);
