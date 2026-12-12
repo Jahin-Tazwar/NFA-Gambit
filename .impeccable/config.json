@@ -20,6 +20,15 @@
         ],
         "createdAt": "2026-12-12T15:31:55.302Z",
         "reason": "Claude: the only match is the king-in-check highlight on the chess board (.board .sq.is-check), a game-state signal, not a decorative wash"
+      },
+      {
+        "rule": "marquee",
+        "value": "*",
+        "files": [
+          "web/index.html"
+        ],
+        "createdAt": "2026-12-12T19:33:09.519Z",
+        "reason": "Claude: sanctioned; the user asked for the NFA-lang approach, whose scrolling commit strip this mirrors with real engine source lines. It pauses on hover and stops under reduced motion"
       }
     ]
   }
