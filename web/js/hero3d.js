@@ -58,8 +58,8 @@ export async function initHero(canvas, ticker, { reduced = false } = {}) {
   renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 
   const scene = new THREE.Scene();
-  scene.background = new THREE.Color(0x0b0a09);
-  scene.fog = new THREE.Fog(0x0b0a09, 16, 30);
+  scene.background = new THREE.Color(0x121317);
+  scene.fog = new THREE.Fog(0x121317, 16, 30);
   const pmrem = new THREE.PMREMGenerator(renderer);
   scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
   scene.environmentIntensity = 0.35;
@@ -217,7 +217,7 @@ export async function initHero(canvas, ticker, { reduced = false } = {}) {
     wide = w / h > 1.15;
     camera.fov = wide ? 30 : 44;
     camera.updateProjectionMatrix();
-    world.position.set(wide ? 4.6 : 0, 0, wide ? -0.6 : -1.2);
+    world.position.set(wide ? 2.4 : 0, 0, wide ? -2.6 : -1.2);
     world.rotation.y = wide ? -0.42 : -0.25;
   }
   resize();
