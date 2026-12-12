@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "web/index.html"
+        ],
+        "createdAt": "2026-12-12T15:31:45.717Z",
+        "reason": "Claude: false positive; the flagged sections (inside, play, next) have 110px+ padding-top below their border-top divider, verified in the browser at 1440 and 375"
+      },
+      {
+        "rule": "radial-halo",
+        "value": "*",
+        "files": [
+          "web/index.html"
+        ],
+        "createdAt": "2026-12-12T15:31:55.302Z",
+        "reason": "Claude: the only match is the king-in-check highlight on the chess board (.board .sq.is-check), a game-state signal, not a decorative wash"
+      }
+    ]
+  }
+}

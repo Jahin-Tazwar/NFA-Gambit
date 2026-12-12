@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NFA's Gambit · a chess engine written by hand</title>
+  <meta name="description" content="A C++ chess engine built from an empty file: move generation, legality, minimax with alpha-beta. Compiled to WebAssembly so you can play it in your browser.">
+  <meta property="og:title" content="NFA's Gambit · a chess engine written by hand">
+  <meta property="og:description" content="1,577 hand-written lines of C++. Minimax, alpha-beta, piece-square tables. Play it in your browser.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0b0a09">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script type="importmap">
+  { "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+  } }
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js" defer></script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#play">Skip to the game</a>
+
+  <!-- Boot sequence: reports the real engine load -->
+  <div class="boot" id="boot" aria-hidden="true">
+    <div class="boot__log mono">
+      <p><span class="boot__k">$</span> em++ -O3 src/engine/*.cpp</p>
+      <p class="boot__line" data-boot="wasm">loading gambit.wasm …</p>
+      <p class="boot__line" data-boot="moves">generating legal moves …</p>
+      <p class="boot__line" data-boot="ready">engine ready</p>
+    </div>
+    <div class="boot__bar"><span></span></div>
+  </div>
+
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <a class="nav__mark" href="#top" aria-label="NFA's Gambit, back to top">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 26h14v-3H9zM11 22h10l-1-7 3-3-2-6h-3l-1 2-2-2-4 4 1 3 3-1-4 4z" fill="currentColor"/></svg>
+      <span>NFA's Gambit</span>
+    </a>
+    <nav class="nav__links" aria-label="Sections">
+      <a href="#why">Why</a>
+      <a href="#journey">Journey</a>
+      <a href="#inside">Inside</a>
+      <a href="#play">Play</a>
+    </nav>
+    <a class="btn btn--small btn--ember" href="#play">Play the engine</a>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <canvas class="hero__gl" id="hero-gl" aria-hidden="true"></canvas>
+      <div class="hero__veil" aria-hidden="true"></div>
+      <div class="wrap hero__inner">
+        <p class="eyebrow mono hero__eyebrow" data-hero>C++17 · minimax · alpha-beta · WebAssembly</p>
+        <h1 class="hero__title" data-hero-title>
+          <span class="hero__line">NFA's</span>
+          <span class="hero__line"><em>Gambit</em></span>
+        </h1>
+        <p class="hero__lede" data-hero>A chess engine written by hand, from an empty file to an opponent that thinks four moves ahead. The real C++ is running in this page right now.</p>
+        <div class="hero__actions" data-hero>
+          <a class="btn btn--ember" href="#play" data-magnetic>Play the engine <span class="btn__arrow">→</span></a>
+          <a class="btn btn--ghost" href="#why" data-magnetic>Read the story</a>
+        </div>
+      </div>
+      <div class="hero__live mono" data-hero aria-live="off">
+        <span class="dot dot--live"></span>
+        <span>Live: engine (black) vs a random mover</span>
+        <span class="hero__ticker" id="hero-ticker">—</span>
+      </div>
+      <div class="hero__scroll mono" data-hero aria-hidden="true"><span></span>scroll</div>
+    </section>
+
+    <!-- ============ WHY ============ -->
+    <section class="why" id="why">
+      <div class="wrap">
+        <h2 class="why__statement" data-words>
+          I asked an AI to be my mentor, then banned it from writing a single line of code. It could explain, question and draw diagrams. Every line of this engine was typed by hand, broken, and fixed again, until the board started thinking back.
+        </h2>
+        <div class="why__grid">
+          <figure class="why__quote">
+            <blockquote class="mono">“Do NOT write any code at any time.”</blockquote>
+            <figcaption>Rule one of <a class="link" href="https://github.com/Jahin-Tazwar/NFA-Gambit/blob/main/PROJECT.md">PROJECT.md</a>, the mentoring contract</figcaption>
+          </figure>
+          <dl class="stats">
+            <div class="stat"><dt>Hand-written C++</dt><dd><span data-count="1577">0</span><small>lines</small></dd></div>
+            <div class="stat"><dt>AI-written engine code</dt><dd><span data-count="0">0</span><small>lines</small></dd></div>
+            <div class="stat"><dt>Playable board to thinking AI</dt><dd><span data-count="12">0</span><small>days</small></dd></div>
+            <div class="stat"><dt>Engine compiled to WebAssembly</dt><dd><span data-count="36">0</span><small>KB</small></dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ JOURNEY ============ -->
+    <section class="journey" id="journey">
+      <div class="journey__pin">
+        <div class="wrap journey__head">
+          <h2 class="h2">Six phases, <em>one square at a time.</em></h2>
+          <div class="journey__progress" aria-hidden="true"><span></span></div>
+        </div>
+        <div class="journey__track" id="journey-track">
+          <article class="phase">
+            <p class="phase__n mono">Phase 01</p>
+            <h3>The board</h3>
+            <p>A mailbox: 64 squares, each owning at most one piece. Bitboards are faster; a mailbox is easier to reason about when you are learning.</p>
+            <pre class="code"><code><span class="t">std::unique_ptr</span>&lt;<span class="t">Piece</span>&gt; m_square[<span class="n">64</span>];</code></pre>
+            <div class="phase__art phase__art--grid" aria-hidden="true"></div>
+          </article>
+          <article class="phase">
+            <p class="phase__n mono">Phase 02</p>
+            <h3>Move generation</h3>
+            <p>One class per piece, each answering a single question: from this square, where can I go? Castling, en passant and promotion come along for the ride.</p>
+            <pre class="code"><code><span class="k">virtual</span> <span class="t">std::vector</span>&lt;<span class="t">Move</span>&gt; getMoves(
+  <span class="k">const</span> <span class="t">Board</span>&amp; board, <span class="k">int</span> square) <span class="k">const</span> = <span class="n">0</span>;</code></pre>
+            <div class="phase__art phase__art--knight" aria-hidden="true"></div>
+          </article>
+          <article class="phase">
+            <p class="phase__n mono">Phase 03</p>
+            <h3>The rules</h3>
+            <p>Make the move, check whether your own king is attacked, unmake it. That one loop handles pins, checks and castling through check. Mate and stalemate fall out of it.</p>
+            <pre class="code"><code><span class="k">bool</span> isCheckMate(<span class="t">PieceColor</span> color);
+<span class="k">bool</span> isStalemate(<span class="t">PieceColor</span> color);</code></pre>
+            <div class="phase__art phase__art--check" aria-hidden="true"></div>
+          </article>
+          <article class="phase">
+            <p class="phase__n mono">Phase 04</p>
+            <h3>A window on it</h3>
+            <p>raylib draws the board. The GUI never knows a single rule of chess: it asks the engine for legal moves and draws whatever comes back.</p>
+            <pre class="code"><code>board.getLegalMovesForSquare(c_square);</code></pre>
+            <div class="phase__art phase__art--gui" aria-hidden="true"></div>
+          </article>
+          <article class="phase">
+            <p class="phase__n mono">Phase 05 · <time datetime="2026-06-29">29 Jun 2026</time></p>
+            <h3>Two players</h3>
+            <p>The first commit: a complete, legal game between two humans on one screen. Turn order, highlights, a promotion picker.</p>
+            <pre class="code"><code>git commit -m <span class="s">"2 Player Playable"</span></code></pre>
+            <div class="phase__art phase__art--commit" aria-hidden="true"></div>
+          </article>
+          <article class="phase">
+            <p class="phase__n mono">Phase 06 · <time datetime="2026-07-11">11 Jul 2026</time></p>
+            <h3>It thinks back</h3>
+            <p>Minimax looks ahead, alpha-beta prunes the branches that cannot matter, captures are searched first, and piece-square tables tell it where pieces like to stand.</p>
+            <pre class="code"><code><span class="k">if</span>(alpha &gt;= beta) <span class="k">break</span>; <span class="c">// Pruning</span></code></pre>
+            <div class="phase__art phase__art--tree" aria-hidden="true"></div>
+          </article>
+          <article class="phase phase--now">
+            <p class="phase__n mono">Now</p>
+            <h3>On the web</h3>
+            <p>The same engine files, untouched, compiled with Emscripten. A 36 KB WebAssembly module, running in a worker beside this page.</p>
+            <pre class="code"><code>em++ -O3 Board.cpp Piece.cpp → gambit.wasm</code></pre>
+            <a class="btn btn--ember" href="#play">Play it now <span class="btn__arrow">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ INSIDE ============ -->
+    <section class="inside" id="inside">
+      <div class="wrap">
+        <h2 class="h2">Engine, bridge, window. <em>Nothing leaks.</em></h2>
+        <p class="lede">The engine has no idea it is being drawn. The window has no idea how a knight moves. They meet at a small set of public calls, which is also why the engine could move to the web unchanged.</p>
+
+        <div class="arch" aria-label="Architecture: the GUI asks the bridge, the bridge calls the engine">
+          <div class="arch__node">
+            <p class="mono arch__tag">GUI</p>
+            <h3>The window</h3>
+            <p>Draws, listens for clicks, knows no rules.</p>
+            <p class="mono arch__files">raylib · this page</p>
+          </div>
+          <div class="arch__wire" aria-hidden="true">
+            <span class="arch__label mono">legal moves for e2?</span>
+            <i class="pulse"></i><i class="pulse pulse--back"></i>
+            <span class="arch__label arch__label--back mono">e3, e4</span>
+          </div>
+          <div class="arch__node">
+            <p class="mono arch__tag">Bridge</p>
+            <h3>The calls</h3>
+            <p>getLegalMovesForSquare, playMove, getBestMove.</p>
+            <p class="mono arch__files">bridge.cpp → WebAssembly</p>
+          </div>
+          <div class="arch__wire" aria-hidden="true">
+            <i class="pulse"></i><i class="pulse pulse--back"></i>
+          </div>
+          <div class="arch__node arch__node--hot">
+            <p class="mono arch__tag">Engine</p>
+            <h3>The brain</h3>
+            <p>Board, pieces, rules, search, evaluation.</p>
+            <p class="mono arch__files">Board.cpp · Piece.cpp</p>
+          </div>
+        </div>
+
+        <div class="lab">
+          <!-- Legality lab -->
+          <article class="lab__card lab__card--wide">
+            <div class="lab__text">
+              <p class="mono eyebrow">Pseudo-legal vs legal</p>
+              <h3>Why the knight on d4 cannot move</h3>
+              <p>Every piece generates its moves without caring about the king. Then the board tries each one and throws away any that leave the king in check. Click a white piece: struck-out squares are what the piece wanted, filled ones are what the rules allow.</p>
+              <div class="lab__legend mono">
+                <span><i class="sw sw--legal"></i>legal</span>
+                <span><i class="sw sw--pseudo"></i>rejected by the filter</span>
+              </div>
+              <p class="lab__readout mono" id="legal-readout">Click a white piece.</p>
+            </div>
+            <div class="miniboard" id="legal-board" role="grid" aria-label="Demo position"></div>
+          </article>
+
+          <!-- Eval heatmap -->
+          <article class="lab__card">
+            <p class="mono eyebrow">Evaluation</p>
+            <h3>Where pieces like to stand</h3>
+            <p>Material counts, then each square adds or takes a bonus from these tables in <span class="mono">Board.cpp</span>.</p>
+            <div class="seg" role="tablist" aria-label="Piece table" id="pst-tabs">
+              <button role="tab" aria-selected="false" data-pst="pawn">Pawn</button>
+              <button role="tab" aria-selected="true" data-pst="knight">Knight</button>
+              <button role="tab" aria-selected="false" data-pst="bishop">Bishop</button>
+              <button role="tab" aria-selected="false" data-pst="rook">Rook</button>
+              <button role="tab" aria-selected="false" data-pst="queen">Queen</button>
+              <button role="tab" aria-selected="false" data-pst="kingMid">King</button>
+              <button role="tab" aria-selected="false" data-pst="kingEnd">King, endgame</button>
+            </div>
+            <div class="heat" id="pst-heat" aria-label="Piece-square table heatmap"></div>
+            <p class="mono heat__readout" id="pst-readout">Hover a square.</p>
+          </article>
+
+          <!-- Search -->
+          <article class="lab__card">
+            <p class="mono eyebrow">Search</p>
+            <h3>Why each move ahead costs so much</h3>
+            <p>Every extra move of look-ahead multiplies the work by around thirty. Alpha-beta cuts most of it away. Time the real engine on your own machine, from the first move of a game:</p>
+            <button class="btn btn--ghost btn--block" id="bench-run">Time depths 1 to 5</button>
+            <ol class="bench" id="bench" aria-live="polite">
+              <li><span class="mono">depth 1</span><i><b></b></i><span class="mono bench__ms">—</span></li>
+              <li><span class="mono">depth 2</span><i><b></b></i><span class="mono bench__ms">—</span></li>
+              <li><span class="mono">depth 3</span><i><b></b></i><span class="mono bench__ms">—</span></li>
+              <li><span class="mono">depth 4</span><i><b></b></i><span class="mono bench__ms">—</span></li>
+              <li><span class="mono">depth 5</span><i><b></b></i><span class="mono bench__ms">—</span></li>
+            </ol>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PLAY ============ -->
+    <section class="play" id="play">
+      <div class="wrap">
+        <div class="play__head">
+          <div>
+            <h2 class="h2">Your move.</h2>
+          </div>
+          <p class="lede">You play white. Black is the engine, the same C++ as the desktop build, searching ahead with alpha-beta in a WebAssembly worker.</p>
+        </div>
+
+        <div class="arena">
+          <div class="evalbar" aria-hidden="true"><span id="evalbar-fill"></span><b class="mono" id="evalbar-num">0.0</b></div>
+
+          <div class="board-wrap">
+            <div class="board" id="board" role="grid" aria-label="Chess board"></div>
+            <div class="promo" id="promo" hidden>
+              <p class="mono">Promote to</p>
+              <div class="promo__row" id="promo-row"></div>
+            </div>
+            <div class="over" id="over" hidden>
+              <p class="mono over__tag" id="over-tag">Game over</p>
+              <p class="over__title" id="over-title">Checkmate</p>
+              <button class="btn btn--ember" id="over-again">Play again</button>
+            </div>
+          </div>
+
+          <aside class="panel" aria-label="Game controls">
+            <div class="panel__opp">
+              <div class="panel__avatar" aria-hidden="true"><img src="assets/pieces/black-king.png" alt=""></div>
+              <div>
+                <p class="panel__name">NFA Engine</p>
+                <p class="mono panel__status" id="status" aria-live="polite">Waiting for white</p>
+              </div>
+              <div class="think" id="think" aria-hidden="true"><i></i><i></i><i></i></div>
+            </div>
+
+            <div class="panel__group">
+              <p class="mono panel__label">Opponent</p>
+              <div class="seg seg--full" role="radiogroup" aria-label="Mode" id="mode">
+                <button role="radio" aria-checked="true" data-mode="engine">Engine</button>
+                <button role="radio" aria-checked="false" data-mode="human">Two players</button>
+              </div>
+            </div>
+
+            <div class="panel__group" id="depth-group">
+              <p class="mono panel__label">Search depth <b id="depth-label">4 · desktop default</b></p>
+              <div class="seg seg--full" role="radiogroup" aria-label="Search depth" id="depth">
+                <button role="radio" aria-checked="false" data-depth="1">1</button>
+                <button role="radio" aria-checked="false" data-depth="2">2</button>
+                <button role="radio" aria-checked="false" data-depth="3">3</button>
+                <button role="radio" aria-checked="true" data-depth="4">4</button>
+                <button role="radio" aria-checked="false" data-depth="5">5</button>
+              </div>
+            </div>
+
+            <div class="panel__group panel__moves">
+              <p class="mono panel__label">Moves</p>
+              <ol class="moves mono" id="moves"></ol>
+            </div>
+
+            <div class="panel__captured" aria-label="Captured pieces">
+              <div id="cap-white"></div>
+              <div id="cap-black"></div>
+            </div>
+
+            <div class="panel__actions">
+              <button class="btn btn--ghost" id="undo">Undo move</button>
+              <button class="btn btn--ghost" id="new">New game</button>
+              <button class="btn btn--icon" id="sound" aria-pressed="true" aria-label="Sound on">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path class="wave" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NEXT ============ -->
+    <section class="next" id="next">
+      <div class="wrap">
+        <h2 class="h2">The engine is <em>still learning.</em></h2>
+        <div class="road">
+          <div class="road__col">
+            <p class="mono road__head"><span class="dot dot--done"></span>Done</p>
+            <ul>
+              <li>Move generation for every piece, castling and en passant</li>
+              <li>Legal filtering: pins, checks, castling through check</li>
+              <li>Checkmate and stalemate detection</li>
+              <li>Undo, promotion picker, capture highlights</li>
+              <li>Minimax with alpha-beta and capture-first ordering</li>
+              <li>Piece-square evaluation with an endgame king</li>
+            </ul>
+          </div>
+          <div class="road__col">
+            <p class="mono road__head"><span class="dot dot--next"></span>Next</p>
+            <ul>
+              <li>Redo, next to undo</li>
+              <li>An on-screen turn indicator in the desktop build</li>
+              <li>UCI, so the engine can plug into any chess GUI</li>
+              <li>Iterative deepening and a transposition table</li>
+              <li>Draws by repetition and the fifty-move rule</li>
+            </ul>
+          </div>
+          <div class="road__cta">
+            <a class="tile" href="https://github.com/Jahin-Tazwar/NFA-Gambit">
+              <p class="mono">Source</p>
+              <p class="tile__title">Read every line on GitHub</p>
+              <span class="tile__arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="tile" href="https://github.com/Jahin-Tazwar/NFA-Gambit/raw/main/game-exe/chess-game.zip">
+              <p class="mono">Windows · 1.2 MB</p>
+              <p class="tile__title">Download the desktop build</p>
+              <span class="tile__arrow" aria-hidden="true">↓</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <a class="foot__word" href="#play" aria-label="Play the engine">
+        <span>Your</span> <em>move.</em>
+      </a>
+      <div class="foot__row mono">
+        <span>Engine: hand-written C++17. This site and its WebAssembly bridge were built with Claude.</span>
+        <a class="link" href="https://github.com/Jahin-Tazwar/NFA-Gambit">github.com/Jahin-Tazwar/NFA-Gambit</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

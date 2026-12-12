@@ -61,6 +61,16 @@ cmake --build build
 
 Run from the project root (not from inside `build/`) — piece sprites are loaded via paths relative to the project root (`./src/assets/pieces/...`).
 
+## Website
+
+`web/` is the project's site: the story of the build plus a playable board. The game runs the **same engine files** (`src/engine/*.cpp`), compiled to WebAssembly with Emscripten and hosted in a Web Worker. No chess logic is reimplemented in JavaScript.
+
+- `web/bridge/bridge.cpp` is a thin C interface over the public `Board` API (glue only, no rules)
+- `web/build-wasm.ps1` rebuilds `web/engine/gambit.{js,wasm}` (needs the Emscripten SDK; set `$env:EMSDK`)
+- `python web/serve.py` serves the site at http://localhost:5173 (any static host works, e.g. GitHub Pages pointed at `web/`)
+
+The site and its bridge were built with Claude; the engine itself stays hand-written.
+
 ## Architecture
 
 The engine (`src/engine`) and GUI (`src/gui`) are kept strictly separated: the engine has no knowledge of raylib or rendering, and the GUI never implements chess rules — it only calls into the engine's public API (`getLegalMovesForSquare`, `playMove`, `isCheckMate`, etc.) and renders the result.
