@@ -140,6 +140,19 @@ function scrollScenes() {
 }
 
 /* ---------- Nav ---------- */
+// In-page links glide here instead of through CSS scroll-behavior, which breaks ScrollTrigger's refresh
+document.addEventListener('click', (e) => {
+  const a = e.target.closest('a[href^="#"]');
+  if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey) return;
+  const id = a.getAttribute('href').slice(1);
+  const target = id ? document.getElementById(id) : document.body;
+  if (!target) return;
+  e.preventDefault();
+  target.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth' });
+  history.replaceState(null, '', `#${id}`);
+  if (a.classList.contains('skip')) document.getElementById('board')?.focus({ preventScroll: true });
+});
+
 function nav() {
   const navEl = $('#nav');
   let lastY = scrollY;

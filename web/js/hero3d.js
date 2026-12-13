@@ -209,13 +209,18 @@ export async function initHero(canvas, ticker, { reduced = false } = {}) {
 
   // Layout & camera
   const pointer = { x: 0, y: 0, tx: 0, ty: 0 };
-  let wide = true;
+  let wide = true, side = false, panX = 0;
+  // Same query as the large-screen hero in style.css: text on the left, so the board moves right
+  const sideMq = matchMedia('(min-width: 1101px) and (min-aspect-ratio: 23/20)');
   function resize() {
     const w = canvas.clientWidth, h = canvas.clientHeight;
     renderer.setSize(w, h, false);
     camera.aspect = w / h;
     wide = w / h > 1.15;
-    camera.fov = wide ? 30 : 44;
+    side = sideMq.matches;
+    camera.fov = side ? 40 : wide ? 30 : 44;
+    // pan sideways in proportion to the visible width, so the board sits near 70% across at any aspect
+    panX = side ? -3.4 * camera.aspect : 0;
     camera.updateProjectionMatrix();
     world.position.set(wide ? 2.4 : 0, 0, wide ? -2.6 : -1.2);
     world.rotation.y = wide ? -0.42 : -0.25;
@@ -245,11 +250,11 @@ export async function initHero(canvas, ticker, { reduced = false } = {}) {
     pointer.y += (pointer.ty - pointer.y) * 0.04;
     const drift = reduced ? 0 : Math.sin(time * 0.12) * 0.6;
     camera.position.set(
-      (wide ? -0.5 : 0) + drift + pointer.x * 1.6,
-      (wide ? 10.5 : 13.5) - pointer.y * 0.9,
+      (wide ? -0.5 : 0) + panX + drift + pointer.x * 1.6,
+      (side ? 12.5 : wide ? 10.5 : 13.5) - pointer.y * 0.9,
       wide ? 15.5 : 15
     );
-    camera.lookAt(wide ? 2.6 : 0, 0, wide ? -0.2 : -0.6);
+    camera.lookAt((wide ? 2.6 : 0) + panX, side ? 2 : 0, wide ? -0.2 : -0.6);
     rim.intensity = 55 + Math.sin(time * 1.3) * 8;
     renderer.render(scene, camera);
   }
